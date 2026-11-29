@@ -14,7 +14,7 @@ Anime currently airing, from AniList, refreshed daily (00:00 UTC) and on every p
   "__version__": 980,
   "data": [
     {
-      "id": 186455,
+      "id": 212888,
       "idMal": 64340,
       "nextAiringEpisode": { "episode": 11, "airingAt": 1796567400 },
       "coverImage": { "large": "…", "extraLarge": "…" },
