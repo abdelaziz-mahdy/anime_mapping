@@ -52,7 +52,7 @@ class AnilistSchedule:
               id
               idMal
               nextAiringEpisode {
-                # episode
+                episode
                 # timeUntilAiring
                 airingAt
               }
