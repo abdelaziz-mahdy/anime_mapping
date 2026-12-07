@@ -1,5 +1,5 @@
 {
-    "__version__": 987,
+    "__version__": 988,
     "data": [
         {
             "id": 21,
@@ -56,8 +56,8 @@
             "id": 2406,
             "idMal": 2406,
             "nextAiringEpisode": {
-                "episode": 2861,
-                "airingAt": 1796549400
+                "episode": 2862,
+                "airingAt": 1797154200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
@@ -90,8 +90,8 @@
             "id": 118123,
             "idMal": 44042,
             "nextAiringEpisode": {
-                "episode": 395,
-                "airingAt": 1796547600
+                "episode": 396,
+                "airingAt": 1797152400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
@@ -107,8 +107,8 @@
             "id": 137653,
             "idMal": 55809,
             "nextAiringEpisode": {
-                "episode": 170,
-                "airingAt": 1796608800
+                "episode": 171,
+                "airingAt": 1797213600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
@@ -430,8 +430,8 @@
             "id": 185756,
             "idMal": 60601,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1796567400
+                "episode": 12,
+                "airingAt": 1797172200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
@@ -447,8 +447,8 @@
             "id": 186541,
             "idMal": 60948,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796560200
+                "episode": 11,
+                "airingAt": 1797165000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
@@ -516,7 +516,7 @@
             "idMal": 63818,
             "nextAiringEpisode": {
                 "episode": 10,
-                "airingAt": 1796738400
+                "airingAt": 1797343200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
@@ -566,8 +566,8 @@
             "id": 189123,
             "idMal": 61323,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796542200
+                "episode": 10,
+                "airingAt": 1797147000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
@@ -600,8 +600,8 @@
             "id": 191788,
             "idMal": 61603,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796544000
+                "episode": 11,
+                "airingAt": 1797148800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
@@ -753,8 +753,8 @@
             "id": 199426,
             "idMal": 62590,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796568300
+                "episode": 11,
+                "airingAt": 1797173100
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg",
@@ -804,8 +804,8 @@
             "id": 200455,
             "idMal": 62753,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796567400
+                "episode": 11,
+                "airingAt": 1797172200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
@@ -821,8 +821,8 @@
             "id": 202079,
             "idMal": 62907,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796562000
+                "episode": 11,
+                "airingAt": 1797166800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202079-nwBpDUms0Bab.png",
@@ -1025,8 +1025,8 @@
             "id": 205896,
             "idMal": 63292,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796567400
+                "episode": 10,
+                "airingAt": 1797172200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
@@ -1124,28 +1124,11 @@
             }
         },
         {
-            "id": 206774,
-            "idMal": 63381,
-            "nextAiringEpisode": {
-                "episode": 8,
-                "airingAt": 1796569200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206774-gXVdrySlLY6y.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206774-gXVdrySlLY6y.jpg"
-            },
-            "title": {
-                "userPreferred": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
-                "native": "\u30de\u30a6\u30b9\u30ab\u30fc\u30bd\u30eb\u3067\u73fe\u5b9f\u3092\u64cd\u4f5c\u3067\u304d\u308b\u3088\u3046\u306b\u306a\u3063\u305f\u306e\u3067\u3001\u5973\u306e\u5b50\u3092\u3044\u3063\u3071\u3044\u30af\u30ea\u30c3\u30af\u3057\u307e\u30fc\u3059",
-                "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu"
-            }
-        },
-        {
             "id": 206814,
             "idMal": 63367,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796566500
+                "episode": 10,
+                "airingAt": 1797171300
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
@@ -1229,8 +1212,8 @@
             "id": 208025,
             "idMal": 63509,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796574000
+                "episode": 11,
+                "airingAt": 1797178800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
@@ -1246,8 +1229,8 @@
             "id": 209032,
             "idMal": 63667,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796563800
+                "episode": 11,
+                "airingAt": 1797168600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209032-R0gP5IFdk7Vd.jpg",
@@ -1280,8 +1263,8 @@
             "id": 209463,
             "idMal": 63753,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796569200
+                "episode": 11,
+                "airingAt": 1797174000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
@@ -1297,8 +1280,8 @@
             "id": 209499,
             "idMal": 63751,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796565600
+                "episode": 11,
+                "airingAt": 1797170400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
@@ -1399,8 +1382,8 @@
             "id": 211877,
             "idMal": 64131,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796573100
+                "episode": 11,
+                "airingAt": 1797177900
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
@@ -1484,8 +1467,8 @@
             "id": 212888,
             "idMal": 64340,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1796567400
+                "episode": 12,
+                "airingAt": 1797172200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
@@ -1569,8 +1552,8 @@
             "id": 213657,
             "idMal": 64503,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796544000
+                "episode": 10,
+                "airingAt": 1797148800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
@@ -1586,8 +1569,8 @@
             "id": 213658,
             "idMal": 64505,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796545800
+                "episode": 10,
+                "airingAt": 1797150600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
@@ -1637,8 +1620,8 @@
             "id": 214593,
             "idMal": 64717,
             "nextAiringEpisode": {
-                "episode": 19,
-                "airingAt": 1796608800
+                "episode": 20,
+                "airingAt": 1796914800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
@@ -1705,8 +1688,8 @@
             "id": 215835,
             "idMal": 64867,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1796558400
+                "episode": 12,
+                "airingAt": 1797768000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
@@ -1824,8 +1807,8 @@
             "id": 217782,
             "idMal": 65167,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796573820
+                "episode": 11,
+                "airingAt": 1797178620
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217782-DV0vODQ68ZRk.png",
@@ -1892,8 +1875,8 @@
             "id": 218217,
             "idMal": 65169,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796580000
+                "episode": 11,
+                "airingAt": 1797184800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png",
@@ -1909,8 +1892,8 @@
             "id": 218532,
             "idMal": 65119,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796612400
+                "episode": 11,
+                "airingAt": 1797217200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
