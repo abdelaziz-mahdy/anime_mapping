@@ -1,5 +1,5 @@
 {
-    "__version__": 988,
+    "__version__": 989,
     "data": [
         {
             "id": 21,
@@ -226,8 +226,8 @@
             "id": 160803,
             "idMal": 54344,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796662800
+                "episode": 11,
+                "airingAt": 1797267600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
@@ -940,8 +940,8 @@
             "id": 204011,
             "idMal": 63098,
             "nextAiringEpisode": {
-                "episode": 7,
-                "airingAt": 1796652000
+                "episode": 8,
+                "airingAt": 1797256800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
@@ -1161,8 +1161,8 @@
             "id": 207191,
             "idMal": 63409,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796646600
+                "episode": 11,
+                "airingAt": 1797251400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
@@ -1246,8 +1246,8 @@
             "id": 209219,
             "idMal": 63712,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1796648400
+                "episode": 11,
+                "airingAt": 1797253200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
@@ -1501,8 +1501,8 @@
             "id": 213188,
             "idMal": 64388,
             "nextAiringEpisode": {
-                "episode": 27,
-                "airingAt": 1796695200
+                "episode": 28,
+                "airingAt": 1797300000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png",
@@ -1909,8 +1909,8 @@
             "id": 218938,
             "idMal": 65184,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1796634000
+                "episode": 10,
+                "airingAt": 1797238800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
