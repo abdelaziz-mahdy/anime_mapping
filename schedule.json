@@ -1,5 +1,5 @@
 {
-    "__version__": 996,
+    "__version__": 997,
     "data": [
         {
             "id": 21,
@@ -702,8 +702,8 @@
             "id": 199409,
             "idMal": 62248,
             "nextAiringEpisode": {
-                "episode": 24,
-                "airingAt": 1797386400
+                "episode": 25,
+                "airingAt": 1797991200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
@@ -968,23 +968,6 @@
                 "userPreferred": "Tougen Anki: Nikko\u30fbKegon no Taki-hen",
                 "native": "\u6843\u6e90\u6697\u9b3c \u65e5\u5149\u30fb\u83ef\u53b3\u306e\u6edd\u7de8",
                 "romaji": "Tougen Anki: Nikko\u30fbKegon no Taki-hen"
-            }
-        },
-        {
-            "id": 204656,
-            "idMal": 63151,
-            "nextAiringEpisode": {
-                "episode": 50,
-                "airingAt": 1797375600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg"
-            },
-            "title": {
-                "userPreferred": "mofusand",
-                "native": "mofusand",
-                "romaji": "mofusand"
             }
         },
         {
@@ -1586,8 +1569,8 @@
             "id": 214974,
             "idMal": 62218,
             "nextAiringEpisode": {
-                "episode": 25,
-                "airingAt": 1797386400
+                "episode": 26,
+                "airingAt": 1797472800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
