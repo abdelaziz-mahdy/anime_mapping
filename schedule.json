@@ -1,5 +1,5 @@
 {
-    "__version__": 999,
+    "__version__": 1000,
     "data": [
         {
             "id": 21,
@@ -105,7 +105,7 @@
         },
         {
             "id": 122510,
-            "idMal": null,
+            "idMal": 62740,
             "nextAiringEpisode": {
                 "episode": 5,
                 "airingAt": 1798077600
@@ -141,8 +141,8 @@
             "id": 137683,
             "idMal": 51836,
             "nextAiringEpisode": {
-                "episode": 184,
-                "airingAt": 1797645600
+                "episode": 185,
+                "airingAt": 1798250400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
@@ -189,23 +189,6 @@
             }
         },
         {
-            "id": 158871,
-            "idMal": 53876,
-            "nextAiringEpisode": {
-                "episode": 162,
-                "airingAt": 1797587700
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158871-GBM9AMDfDRSu.jpg"
-            },
-            "title": {
-                "userPreferred": "Pocket Monsters (2023)",
-                "native": "\u30dd\u30b1\u30c3\u30c8\u30e2\u30f3\u30b9\u30bf\u30fc (2023)",
-                "romaji": "Pocket Monsters (2023)"
-            }
-        },
-        {
             "id": 160803,
             "idMal": 54344,
             "nextAiringEpisode": {
@@ -226,8 +209,8 @@
             "id": 165159,
             "idMal": 56566,
             "nextAiringEpisode": {
-                "episode": 145,
-                "airingAt": 1797588000
+                "episode": 146,
+                "airingAt": 1798192800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
@@ -294,8 +277,8 @@
             "id": 178083,
             "idMal": 59088,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797610980
+                "episode": 13,
+                "airingAt": 1798215780
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
@@ -379,8 +362,8 @@
             "id": 183231,
             "idMal": 60153,
             "nextAiringEpisode": {
-                "episode": 37,
-                "airingAt": 1797639960
+                "episode": 38,
+                "airingAt": 1798244760
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
@@ -430,8 +413,8 @@
             "id": 186742,
             "idMal": 61014,
             "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1797600600
+                "episode": 11,
+                "airingAt": 1798205400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
@@ -583,8 +566,8 @@
             "id": 194207,
             "idMal": 62039,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797586800
+                "episode": 13,
+                "airingAt": 1798191600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg",
@@ -594,23 +577,6 @@
                 "userPreferred": "Pan Dorobou",
                 "native": "\u30d1\u30f3\u3069\u308d\u307c\u3046",
                 "romaji": "Pan Dorobou"
-            }
-        },
-        {
-            "id": 195516,
-            "idMal": 61987,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797602400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg"
-            },
-            "title": {
-                "userPreferred": "Kusuriya no Hitorigoto 3rd Season",
-                "native": "\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068 \u7b2c3\u671f",
-                "romaji": "Kusuriya no Hitorigoto 3rd Season"
             }
         },
         {
@@ -838,8 +804,8 @@
             "id": 202851,
             "idMal": 63240,
             "nextAiringEpisode": {
-                "episode": 29,
-                "airingAt": 1797649200
+                "episode": 30,
+                "airingAt": 1798254000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg",
@@ -872,8 +838,8 @@
             "id": 203275,
             "idMal": 63045,
             "nextAiringEpisode": {
-                "episode": 8,
-                "airingAt": 1797595200
+                "episode": 9,
+                "airingAt": 1798200000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
@@ -900,23 +866,6 @@
                 "userPreferred": "Kyoufu Collector",
                 "native": "\u6050\u6016\u30b3\u30ec\u30af\u30bf\u30fc",
                 "romaji": "Kyoufu Collector"
-            }
-        },
-        {
-            "id": 203490,
-            "idMal": 63061,
-            "nextAiringEpisode": {
-                "episode": 24,
-                "airingAt": 1797606000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg"
-            },
-            "title": {
-                "userPreferred": "Uchi no Otouto-domo ga Sumimasen",
-                "native": "\u3046\u3061\u306e\u5f1f\u3069\u3082\u304c\u3059\u307f\u307e\u305b\u3093",
-                "romaji": "Uchi no Otouto-domo ga Sumimasen"
             }
         },
         {
@@ -954,20 +903,20 @@
             }
         },
         {
-            "id": 204650,
-            "idMal": 63181,
+            "id": 204656,
+            "idMal": 63151,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797604200
+                "episode": 51,
+                "airingAt": 1797945900
             },
             "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg"
             },
             "title": {
-                "userPreferred": "Tougen Anki: Nikko\u30fbKegon no Taki-hen",
-                "native": "\u6843\u6e90\u6697\u9b3c \u65e5\u5149\u30fb\u83ef\u53b3\u306e\u6edd\u7de8",
-                "romaji": "Tougen Anki: Nikko\u30fbKegon no Taki-hen"
+                "userPreferred": "mofusand",
+                "native": "mofusand",
+                "romaji": "mofusand"
             }
         },
         {
@@ -1008,8 +957,8 @@
             "id": 205909,
             "idMal": 63293,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797604200
+                "episode": 12,
+                "airingAt": 1798209000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
@@ -1484,8 +1433,8 @@
             "id": 214260,
             "idMal": 61619,
             "nextAiringEpisode": {
-                "episode": 25,
-                "airingAt": 1797642000
+                "episode": 26,
+                "airingAt": 1798246800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg",
@@ -1518,8 +1467,8 @@
             "id": 214703,
             "idMal": 64718,
             "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1797634800
+                "episode": 14,
+                "airingAt": 1798239600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
@@ -1529,23 +1478,6 @@
                 "userPreferred": "Ghost Meets Gal!",
                 "native": "\u3054\u30fc\u3059\u3068\u30fb\u307f\u30fc\u3064\u30fb\u304e\u3083\u308b\uff01",
                 "romaji": "Ghost Meets Gal!"
-            }
-        },
-        {
-            "id": 214968,
-            "idMal": 64789,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797640200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214968-rrPSP2nKF40C.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214968-rrPSP2nKF40C.jpg"
-            },
-            "title": {
-                "userPreferred": "Nezumi-kun no Chokki (TV) 2nd Season",
-                "native": "\u306d\u305a\u307f\u304f\u3093\u306e\u30c1\u30e7\u30c3\u30ad (TV) \u7b2c2\u671f",
-                "romaji": "Nezumi-kun no Chokki (TV) 2nd Season"
             }
         },
         {
@@ -1586,8 +1518,8 @@
             "id": 216557,
             "idMal": 63157,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797640200
+                "episode": 13,
+                "airingAt": 1798245000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
@@ -1614,23 +1546,6 @@
                 "userPreferred": "Punirunes Puni 4",
                 "native": "\u3077\u306b\u308b\u3093\u305a \u3077\u306b\uff14",
                 "romaji": "Punirunes Puni 4"
-            }
-        },
-        {
-            "id": 216895,
-            "idMal": 65009,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797596700
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216895-Ofx4FSKFa4CQ.jpg"
-            },
-            "title": {
-                "userPreferred": "Aoki Denshou: Welsh & Shedar",
-                "native": "\u84bc\u304d\u4f1d\u627f \u30a6\u30a7\u30eb\u30b7\u30e5&\u30b7\u30a7\u30fc\u30c0\u30fc",
-                "romaji": "Aoki Denshou: Welsh & Shedar"
             }
         },
         {
