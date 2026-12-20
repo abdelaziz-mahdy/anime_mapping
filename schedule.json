@@ -1,5 +1,5 @@
 {
-    "__version__": 1000,
+    "__version__": 1001,
     "data": [
         {
             "id": 21,
@@ -22,8 +22,8 @@
             "id": 235,
             "idMal": 235,
             "nextAiringEpisode": {
-                "episode": 1224,
-                "airingAt": 1797670800
+                "episode": 1225,
+                "airingAt": 1798275600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
@@ -39,8 +39,8 @@
             "id": 966,
             "idMal": 966,
             "nextAiringEpisode": {
-                "episode": 1366,
-                "airingAt": 1797665400
+                "episode": 1367,
+                "airingAt": 1798270200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
@@ -73,8 +73,8 @@
             "id": 8687,
             "idMal": 8687,
             "nextAiringEpisode": {
-                "episode": 946,
-                "airingAt": 1797667200
+                "episode": 947,
+                "airingAt": 1798272000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
@@ -175,8 +175,8 @@
             "id": 155723,
             "idMal": null,
             "nextAiringEpisode": {
-                "episode": 436,
-                "airingAt": 1797732000
+                "episode": 437,
+                "airingAt": 1798336800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png",
@@ -220,23 +220,6 @@
                 "userPreferred": "BEYBLADE X",
                 "native": "BEYBLADE X",
                 "romaji": "BEYBLADE X"
-            }
-        },
-        {
-            "id": 169581,
-            "idMal": 56733,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1797692400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169581-UlAviVH36Hxi.png"
-            },
-            "title": {
-                "userPreferred": "Magical\u2605Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-                "native": "\u30de\u30b8\u30ab\u30eb\u2605\u30a8\u30af\u30b9\u30d7\u30ed\u30fc\u30e9\u30fc\u3000\u30a8\u30ed\u30b2\u306e\u53cb\u4eba\u30ad\u30e3\u30e9\u306b\u8ee2\u751f\u3057\u305f\u3051\u3069\u3001\u30b2\u30fc\u30e0\u77e5\u8b58\u4f7f\u3063\u3066\u81ea\u7531\u306b\u751f\u304d\u308b",
-                "romaji": "Magical\u2605Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru"
             }
         },
         {
@@ -342,23 +325,6 @@
             }
         },
         {
-            "id": 180894,
-            "idMal": 59787,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797681600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png"
-            },
-            "title": {
-                "userPreferred": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-                "native": "\u30ed\u30e1\u30ea\u30a2\u6226\u8a18 \u301c\u9b54\u738b\u3092\u5012\u3057\u305f\u5f8c\u3082\u4eba\u985e\u3084\u3070\u305d\u3046\u3060\u304b\u3089\u8ecd\u968a\u7d44\u7e54\u3057\u305f\u301c",
-                "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita"
-            }
-        },
-        {
             "id": 183231,
             "idMal": 60153,
             "nextAiringEpisode": {
@@ -379,8 +345,8 @@
             "id": 185646,
             "idMal": 60534,
             "nextAiringEpisode": {
-                "episode": 89,
-                "airingAt": 1797721200
+                "episode": 90,
+                "airingAt": 1798326000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg",
@@ -441,23 +407,6 @@
                 "userPreferred": "Gensou Suikoden",
                 "native": "\u5e7b\u60f3\u6c34\u6ef8\u4f1d",
                 "romaji": "Gensou Suikoden"
-            }
-        },
-        {
-            "id": 187402,
-            "idMal": 61153,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1797685200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg"
-            },
-            "title": {
-                "userPreferred": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
-                "native": "\u8ee2\u751f\u3057\u305f\u5927\u8056\u5973\u306f\u3001\u8056\u5973\u3067\u3042\u308b\u3053\u3068\u3092\u3072\u305f\u96a0\u3059",
-                "romaji": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu"
             }
         },
         {
@@ -532,8 +481,8 @@
             "id": 191656,
             "idMal": 61578,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797694200
+                "episode": 12,
+                "airingAt": 1798299000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
@@ -583,8 +532,8 @@
             "id": 195571,
             "idMal": 61999,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797669000
+                "episode": 12,
+                "airingAt": 1798273800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
@@ -600,8 +549,8 @@
             "id": 195604,
             "idMal": 61967,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797688800
+                "episode": 13,
+                "airingAt": 1798293600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
@@ -634,8 +583,8 @@
             "id": 199007,
             "idMal": 62524,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797690600
+                "episode": 12,
+                "airingAt": 1798295400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg",
@@ -767,23 +716,6 @@
             }
         },
         {
-            "id": 202250,
-            "idMal": 62922,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797697800
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg"
-            },
-            "title": {
-                "userPreferred": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-                "native": "\u8cb8\u3057\u305f\u9b54\u529b\u306f\u3010\u30ea\u30dc\u6255\u3044\u3011\u3067\u5f37\u5236\u5fb4\u53ce",
-                "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu"
-            }
-        },
-        {
             "id": 202846,
             "idMal": 62958,
             "nextAiringEpisode": {
@@ -821,8 +753,8 @@
             "id": 202957,
             "idMal": 63042,
             "nextAiringEpisode": {
-                "episode": 46,
-                "airingAt": 1797723000
+                "episode": 47,
+                "airingAt": 1798327800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
@@ -855,8 +787,8 @@
             "id": 203473,
             "idMal": 63053,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797691500
+                "episode": 12,
+                "airingAt": 1798296300
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
@@ -889,8 +821,8 @@
             "id": 204269,
             "idMal": 63125,
             "nextAiringEpisode": {
-                "episode": 37,
-                "airingAt": 1797717600
+                "episode": 38,
+                "airingAt": 1798322400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png",
@@ -940,8 +872,8 @@
             "id": 205907,
             "idMal": 59637,
             "nextAiringEpisode": {
-                "episode": 5,
-                "airingAt": 1797674400
+                "episode": 6,
+                "airingAt": 1798279200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg",
@@ -974,8 +906,8 @@
             "id": 206215,
             "idMal": 62717,
             "nextAiringEpisode": {
-                "episode": 6,
-                "airingAt": 1797732000
+                "episode": 7,
+                "airingAt": 1798336800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg",
@@ -1008,8 +940,8 @@
             "id": 206523,
             "idMal": 63352,
             "nextAiringEpisode": {
-                "episode": 38,
-                "airingAt": 1797726600
+                "episode": 39,
+                "airingAt": 1798331400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206523-2IaJCk4R7i63.jpg",
@@ -1192,57 +1124,6 @@
             }
         },
         {
-            "id": 209562,
-            "idMal": 63764,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797690600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209562-kQQbTKDuql9p.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg"
-            },
-            "title": {
-                "userPreferred": "Vertex Force",
-                "native": "\u30d0\u30fc\u30c6\u30c3\u30af\u30b9\u30d5\u30a9\u30fc\u30b9",
-                "romaji": "Vertex Force"
-            }
-        },
-        {
-            "id": 209709,
-            "idMal": 63901,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797665340
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png"
-            },
-            "title": {
-                "userPreferred": "Sirotan",
-                "native": "\u3057\u308d\u305f\u3093",
-                "romaji": "Sirotan"
-            }
-        },
-        {
-            "id": 209872,
-            "idMal": 63801,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797695700
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209872-RBeVPqwejHFp.jpg"
-            },
-            "title": {
-                "userPreferred": "Ranma 1/2 (2024) 3rd Season",
-                "native": "\u3089\u3093\u307e1/2 (2024) \u7b2c3\u671f",
-                "romaji": "Ranma 1/2 (2024) 3rd Season"
-            }
-        },
-        {
             "id": 211778,
             "idMal": 64084,
             "nextAiringEpisode": {
@@ -1297,8 +1178,8 @@
             "id": 212799,
             "idMal": 64326,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797672300
+                "episode": 12,
+                "airingAt": 1798277100
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
@@ -1348,8 +1229,8 @@
             "id": 213298,
             "idMal": 64430,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797717600
+                "episode": 13,
+                "airingAt": 1798322400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg",
@@ -1365,8 +1246,8 @@
             "id": 213356,
             "idMal": 64398,
             "nextAiringEpisode": {
-                "episode": 27,
-                "airingAt": 1797732000
+                "episode": 28,
+                "airingAt": 1798336800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213356-nYFTX2yeMBd5.jpg",
@@ -1519,7 +1400,7 @@
             "idMal": 63157,
             "nextAiringEpisode": {
                 "episode": 13,
-                "airingAt": 1798245000
+                "airingAt": 1799454600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
@@ -1535,8 +1416,8 @@
             "id": 216860,
             "idMal": null,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797725760
+                "episode": 13,
+                "airingAt": 1798330560
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216860-ghfSopHbPVNa.png",
@@ -1600,23 +1481,6 @@
             }
         },
         {
-            "id": 217787,
-            "idMal": 64211,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797728400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg"
-            },
-            "title": {
-                "userPreferred": "Pop Pap Polters",
-                "native": "\u30dd\u30c3\u30d7\u30d1\u30c3\u30d7\u30dd\u30eb\u30bf\u30fc\u30ba",
-                "romaji": "Pop Pap Polters"
-            }
-        },
-        {
             "id": 218008,
             "idMal": null,
             "nextAiringEpisode": {
@@ -1631,23 +1495,6 @@
                 "userPreferred": "Chibi Godzilla no Gyakushuu Season 4",
                 "native": "\u3061\u3073\u30b4\u30b8\u30e9\u306e\u9006\u8972 \u30b7\u30fc\u30ba\u30f34",
                 "romaji": "Chibi Godzilla no Gyakushuu Season 4"
-            }
-        },
-        {
-            "id": 218011,
-            "idMal": 64028,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797717600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg"
-            },
-            "title": {
-                "userPreferred": "Tanuki to Kitsune (TV)",
-                "native": "\u30bf\u30cc\u30ad\u3068\u30ad\u30c4\u30cd",
-                "romaji": "Tanuki to Kitsune (TV)"
             }
         },
         {
