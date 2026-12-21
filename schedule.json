@@ -1,5 +1,5 @@
 {
-    "__version__": 1001,
+    "__version__": 1002,
     "data": [
         {
             "id": 21,
@@ -56,8 +56,8 @@
             "id": 2406,
             "idMal": 2406,
             "nextAiringEpisode": {
-                "episode": 2863,
-                "airingAt": 1797759000
+                "episode": 2864,
+                "airingAt": 1798363800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
@@ -90,8 +90,8 @@
             "id": 118123,
             "idMal": 44042,
             "nextAiringEpisode": {
-                "episode": 397,
-                "airingAt": 1797757200
+                "episode": 398,
+                "airingAt": 1798362000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
@@ -124,8 +124,8 @@
             "id": 137653,
             "idMal": 55809,
             "nextAiringEpisode": {
-                "episode": 172,
-                "airingAt": 1797818400
+                "episode": 173,
+                "airingAt": 1798423200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
@@ -362,8 +362,8 @@
             "id": 186541,
             "idMal": 60948,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797769800
+                "episode": 13,
+                "airingAt": 1798374600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
@@ -464,8 +464,8 @@
             "id": 189123,
             "idMal": 61323,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797751800
+                "episode": 12,
+                "airingAt": 1798356600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
@@ -492,23 +492,6 @@
                 "userPreferred": "Seitokai ni mo Ana wa Aru!",
                 "native": "\u751f\u5f92\u4f1a\u306b\u3082\u7a74\u306f\u3042\u308b\uff01",
                 "romaji": "Seitokai ni mo Ana wa Aru!"
-            }
-        },
-        {
-            "id": 191788,
-            "idMal": 61603,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797753600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg"
-            },
-            "title": {
-                "userPreferred": "Aoashi 2nd Season",
-                "native": "\u30a2\u30aa\u30a2\u30b7 \u7b2c2\u671f",
-                "romaji": "Aoashi 2nd Season"
             }
         },
         {
@@ -634,8 +617,8 @@
             "id": 199426,
             "idMal": 62590,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797777900
+                "episode": 13,
+                "airingAt": 1798382700
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg",
@@ -679,40 +662,6 @@
                 "userPreferred": "Choujun! Choujou Senpai",
                 "native": "\u8d85\u5de1\uff01\u8d85\u6761\u5148\u8f29",
                 "romaji": "Choujun! Choujou Senpai"
-            }
-        },
-        {
-            "id": 200455,
-            "idMal": 62753,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797777000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png"
-            },
-            "title": {
-                "userPreferred": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-                "native": "\u5f31\u6c17MAX\u4ee4\u5b22\u306a\u306e\u306b\u3001\u8fa3\u8155\u5a5a\u7d04\u8005\u69d8\u306e\u8ced\u3051\u306b\u4e57\u3063\u3066\u3057\u307e\u3063\u305f",
-                "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
-            }
-        },
-        {
-            "id": 202079,
-            "idMal": 62907,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797771600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202079-nwBpDUms0Bab.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202079-nwBpDUms0Bab.png"
-            },
-            "title": {
-                "userPreferred": "Oji-san wa Kawaii Mono ga Osuki.",
-                "native": "\u304a\u3058\u3055\u3093\u306f\u30ab\u30ef\u30a4\u30a4\u3082\u306e\u304c\u304a\u597d\u304d\u3002",
-                "romaji": "Oji-san wa Kawaii Mono ga Osuki."
             }
         },
         {
@@ -855,8 +804,8 @@
             "id": 205896,
             "idMal": 63292,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797777000
+                "episode": 12,
+                "airingAt": 1798381800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
@@ -957,8 +906,8 @@
             "id": 206814,
             "idMal": 63367,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797776100
+                "episode": 12,
+                "airingAt": 1798380900
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
@@ -1022,40 +971,6 @@
             }
         },
         {
-            "id": 208025,
-            "idMal": 63509,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797783600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg"
-            },
-            "title": {
-                "userPreferred": "Dark Summoner to Dekiteiru",
-                "native": "\u30c0\u30fc\u30af\u30b5\u30e2\u30ca\u30fc\u3068\u30c7\u30ad\u3066\u3044\u308b",
-                "romaji": "Dark Summoner to Dekiteiru"
-            }
-        },
-        {
-            "id": 209032,
-            "idMal": 63667,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797773400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209032-R0gP5IFdk7Vd.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209032-R0gP5IFdk7Vd.jpg"
-            },
-            "title": {
-                "userPreferred": "Mahou no Shimai LuluttoLilly Part 2",
-                "native": "\u9b54\u6cd5\u306e\u59c9\u59b9\u30eb\u30eb\u30c3\u30c8\u30ea\u30ea\u30a3 \u7b2c2\u30af\u30fc\u30eb",
-                "romaji": "Mahou no Shimai LuluttoLilly Part 2"
-            }
-        },
-        {
             "id": 209219,
             "idMal": 63712,
             "nextAiringEpisode": {
@@ -1076,8 +991,8 @@
             "id": 209463,
             "idMal": 63753,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797778800
+                "episode": 13,
+                "airingAt": 1798988400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
@@ -1087,23 +1002,6 @@
                 "userPreferred": "Kanata Kara",
                 "native": "\u5f7c\u65b9\u304b\u3089",
                 "romaji": "Kanata Kara"
-            }
-        },
-        {
-            "id": 209499,
-            "idMal": 63751,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797775200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg"
-            },
-            "title": {
-                "userPreferred": "TANK CHAIR: Sensha Isu",
-                "native": "TANK CHAIR-\u6226\u8eca\u6905\u5b50-",
-                "romaji": "TANK CHAIR: Sensha Isu"
             }
         },
         {
@@ -1138,23 +1036,6 @@
                 "userPreferred": "Sekai Saikyou no Majo, Hajimemashita",
                 "native": "\u4e16\u754c\u6700\u5f37\u306e\u9b54\u5973\u3001\u59cb\u3081\u307e\u3057\u305f",
                 "romaji": "Sekai Saikyou no Majo, Hajimemashita"
-            }
-        },
-        {
-            "id": 211877,
-            "idMal": 64131,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797782700
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211877-yWQ2r7XmWvG6.jpg"
-            },
-            "title": {
-                "userPreferred": "Kanojo no Tomodachi",
-                "native": "\u5f7c\u5973\u306e\u53cb\u9054",
-                "romaji": "Kanojo no Tomodachi"
             }
         },
         {
@@ -1263,8 +1144,8 @@
             "id": 213657,
             "idMal": 64503,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797753600
+                "episode": 12,
+                "airingAt": 1798358400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
@@ -1280,8 +1161,8 @@
             "id": 213658,
             "idMal": 64505,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797755400
+                "episode": 12,
+                "airingAt": 1798360200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
@@ -1331,8 +1212,8 @@
             "id": 214593,
             "idMal": 64717,
             "nextAiringEpisode": {
-                "episode": 23,
-                "airingAt": 1797818400
+                "episode": 24,
+                "airingAt": 1798124400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
@@ -1382,8 +1263,8 @@
             "id": 215835,
             "idMal": 64867,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797768000
+                "episode": 13,
+                "airingAt": 1798372800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
@@ -1464,23 +1345,6 @@
             }
         },
         {
-            "id": 217782,
-            "idMal": 65167,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797783420
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217782-DV0vODQ68ZRk.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217782-DV0vODQ68ZRk.png"
-            },
-            "title": {
-                "userPreferred": "Kanojo no Tomodachi Mini Anime Gekijou",
-                "native": "\u5f7c\u5973\u306e\u53cb\u9054 \u30df\u30cb\u30a2\u30cb\u30e1\u5287\u5834",
-                "romaji": "Kanojo no Tomodachi Mini Anime Gekijou"
-            }
-        },
-        {
             "id": 218008,
             "idMal": null,
             "nextAiringEpisode": {
@@ -1495,40 +1359,6 @@
                 "userPreferred": "Chibi Godzilla no Gyakushuu Season 4",
                 "native": "\u3061\u3073\u30b4\u30b8\u30e9\u306e\u9006\u8972 \u30b7\u30fc\u30ba\u30f34",
                 "romaji": "Chibi Godzilla no Gyakushuu Season 4"
-            }
-        },
-        {
-            "id": 218217,
-            "idMal": 65169,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797789600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218217-crIGlnQDg0bJ.png"
-            },
-            "title": {
-                "userPreferred": "JK Dark Summoner to Deki......Dei Nai!?",
-                "native": "JK\u30c0\u30fc\u30af\u30b5\u30e2\u30ca\u30fc\u3068\u30c7\u30ad\u3002\u3002\u3002\u3002\u3002\u3002\u3067\u3044\u306a\u3044!?",
-                "romaji": "JK Dark Summoner to Deki......Dei Nai!?"
-            }
-        },
-        {
-            "id": 218532,
-            "idMal": 65119,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797822000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218532-I1GCprJrJ5sm.png"
-            },
-            "title": {
-                "userPreferred": "Maomao no Hitorigoto 3rd Season",
-                "native": "\u732b\u732b\u306e\u3072\u3068\u308a\u3054\u3068 \u7b2c3\u671f",
-                "romaji": "Maomao no Hitorigoto 3rd Season"
             }
         },
         {
