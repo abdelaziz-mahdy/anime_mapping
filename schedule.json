@@ -1,5 +1,5 @@
 {
-    "__version__": 1002,
+    "__version__": 1003,
     "data": [
         {
             "id": 21,
@@ -186,23 +186,6 @@
                 "userPreferred": "Wushen Zhuzai: Da Wei Pian",
                 "native": "\u6b66\u795e\u4e3b\u5bb0 \u5927\u5a01\u7bc7",
                 "romaji": "Wushen Zhuzai: Da Wei Pian"
-            }
-        },
-        {
-            "id": 160803,
-            "idMal": 54344,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797872400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png"
-            },
-            "title": {
-                "userPreferred": "Mahou Shoujo Ikusei Keikaku: restart",
-                "native": "\u9b54\u6cd5\u5c11\u5973\u80b2\u6210\u8a08\u753b restart",
-                "romaji": "Mahou Shoujo Ikusei Keikaku: restart"
             }
         },
         {
@@ -753,8 +736,8 @@
             "id": 204011,
             "idMal": 63098,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1797861600
+                "episode": 10,
+                "airingAt": 1798466400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
@@ -937,23 +920,6 @@
             }
         },
         {
-            "id": 207191,
-            "idMal": 63409,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797856200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg"
-            },
-            "title": {
-                "userPreferred": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-                "native": "\u3069\u3046\u3082\u3001\u597d\u304d\u306a\u4eba\u306b\u60da\u308c\u85ac\u3092\u4f9d\u983c\u3055\u308c\u305f\u9b54\u5973\u3067\u3059\u3002",
-                "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu."
-            }
-        },
-        {
             "id": 207329,
             "idMal": 63431,
             "nextAiringEpisode": {
@@ -968,23 +934,6 @@
                 "userPreferred": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
                 "native": "\u8ffd\u653e\u3055\u308c\u305f\u30c1\u30fc\u30c8\u4ed8\u4e0e\u9b54\u8853\u5e2b\u306f\u6c17\u307e\u307e\u306a\u30bb\u30ab\u30f3\u30c9\u30e9\u30a4\u30d5\u3092\u8b33\u6b4c\u3059\u308b\u3002\u3000\uff5e\u4ffa\u306f\u6b66\u5668\u3060\u3051\u3058\u3083\u306a\u304f\u3001\u3042\u3089\u3086\u308b\u3082\u306e\u306b\u300e\u5f37\u5316\u30dd\u30a4\u30f3\u30c8\u300f\u3092\u4ed8\u4e0e\u3067\u304d\u308b\u3057\u3001\u4ffa\u306e\u610f\u601d\u3067\u3044\u3064\u3067\u3082\u52b9\u679c\u3092\u89e3\u9664\u3067\u304d\u308b\u3051\u3069\u3001\u6b8b\u3063\u305f\u4eba\u305f\u3061\u5927\u4e08\u592b\uff1f\uff5e",
                 "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?"
-            }
-        },
-        {
-            "id": 209219,
-            "idMal": 63712,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797858000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg"
-            },
-            "title": {
-                "userPreferred": "Tensei Goblin Dakedo Shitsumon Aru?",
-                "native": "\u8ee2\u751f\u30b4\u30d6\u30ea\u30f3\u3060\u3051\u3069\u8cea\u554f\u3042\u308b\uff1f",
-                "romaji": "Tensei Goblin Dakedo Shitsumon Aru?"
             }
         },
         {
@@ -1093,8 +1042,8 @@
             "id": 213188,
             "idMal": 64388,
             "nextAiringEpisode": {
-                "episode": 29,
-                "airingAt": 1797904800
+                "episode": 30,
+                "airingAt": 1798509600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png",
@@ -1362,11 +1311,28 @@
             }
         },
         {
+            "id": 218011,
+            "idMal": 64028,
+            "nextAiringEpisode": {
+                "episode": 13,
+                "airingAt": 1798322400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218011-dPgr1MlfSuhH.jpg"
+            },
+            "title": {
+                "userPreferred": "Tanuki to Kitsune (TV)",
+                "native": "\u30bf\u30cc\u30ad\u3068\u30ad\u30c4\u30cd",
+                "romaji": "Tanuki to Kitsune (TV)"
+            }
+        },
+        {
             "id": 218938,
             "idMal": 65184,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797843600
+                "episode": 12,
+                "airingAt": 1798448400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
