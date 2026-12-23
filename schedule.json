@@ -1,5 +1,5 @@
 {
-    "__version__": 1003,
+    "__version__": 1004,
     "data": [
         {
             "id": 21,
@@ -274,23 +274,6 @@
             }
         },
         {
-            "id": 179876,
-            "idMal": 59415,
-            "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797957900
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg"
-            },
-            "title": {
-                "userPreferred": "DARK MACHINE: The Animation",
-                "native": "DARK MACHINE -The Animation-",
-                "romaji": "DARK MACHINE: The Animation"
-            }
-        },
-        {
             "id": 180136,
             "idMal": 59741,
             "nextAiringEpisode": {
@@ -379,8 +362,8 @@
             "id": 187316,
             "idMal": 61140,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797949800
+                "episode": 13,
+                "airingAt": 1799159400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
@@ -396,8 +379,8 @@
             "id": 187990,
             "idMal": 63818,
             "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797948000
+                "episode": 12,
+                "airingAt": 1798552800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
@@ -529,23 +512,6 @@
             }
         },
         {
-            "id": 198727,
-            "idMal": 62484,
-            "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1797948000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg"
-            },
-            "title": {
-                "userPreferred": "Chitose-kun wa Ramune Bin no Naka Part 2",
-                "native": "\u5343\u6b73\u304f\u3093\u306f\u30e9\u30e0\u30cd\u74f6\u306e\u306a\u304b 2\u30af\u30fc\u30eb",
-                "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2"
-            }
-        },
-        {
             "id": 199007,
             "idMal": 62524,
             "nextAiringEpisode": {
@@ -583,8 +549,8 @@
             "id": 199409,
             "idMal": 62248,
             "nextAiringEpisode": {
-                "episode": 25,
-                "airingAt": 1797991200
+                "episode": 26,
+                "airingAt": 1798596000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
@@ -628,23 +594,6 @@
                 "userPreferred": "Tetsuryou! meet with Tetsudou Musume",
                 "native": "\u3066\u3064\u308a\u3087\u30fc\uff01meet with \u9244\u9053\u3080\u3059\u3081",
                 "romaji": "Tetsuryou! meet with Tetsudou Musume"
-            }
-        },
-        {
-            "id": 200294,
-            "idMal": 62696,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797948000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg"
-            },
-            "title": {
-                "userPreferred": "Choujun! Choujou Senpai",
-                "native": "\u8d85\u5de1\uff01\u8d85\u6761\u5148\u8f29",
-                "romaji": "Choujun! Choujou Senpai"
             }
         },
         {
@@ -770,8 +719,8 @@
             "id": 204656,
             "idMal": 63151,
             "nextAiringEpisode": {
-                "episode": 51,
-                "airingAt": 1797945900
+                "episode": 52,
+                "airingAt": 1798550700
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
@@ -906,8 +855,8 @@
             "id": 206949,
             "idMal": 63382,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797942300
+                "episode": 13,
+                "airingAt": 1799151900
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
@@ -917,23 +866,6 @@
                 "userPreferred": "Kyouran Reijou Nia Liston",
                 "native": "\u51f6\u4e71\u4ee4\u5b22\u30cb\u30a2\u30fb\u30ea\u30b9\u30c8\u30f3",
                 "romaji": "Kyouran Reijou Nia Liston"
-            }
-        },
-        {
-            "id": 207329,
-            "idMal": 63431,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797951600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png"
-            },
-            "title": {
-                "userPreferred": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-                "native": "\u8ffd\u653e\u3055\u308c\u305f\u30c1\u30fc\u30c8\u4ed8\u4e0e\u9b54\u8853\u5e2b\u306f\u6c17\u307e\u307e\u306a\u30bb\u30ab\u30f3\u30c9\u30e9\u30a4\u30d5\u3092\u8b33\u6b4c\u3059\u308b\u3002\u3000\uff5e\u4ffa\u306f\u6b66\u5668\u3060\u3051\u3058\u3083\u306a\u304f\u3001\u3042\u3089\u3086\u308b\u3082\u306e\u306b\u300e\u5f37\u5316\u30dd\u30a4\u30f3\u30c8\u300f\u3092\u4ed8\u4e0e\u3067\u304d\u308b\u3057\u3001\u4ffa\u306e\u610f\u601d\u3067\u3044\u3064\u3067\u3082\u52b9\u679c\u3092\u89e3\u9664\u3067\u304d\u308b\u3051\u3069\u3001\u6b8b\u3063\u305f\u4eba\u305f\u3061\u5927\u4e08\u592b\uff1f\uff5e",
-                "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?"
             }
         },
         {
@@ -951,23 +883,6 @@
                 "userPreferred": "Kanata Kara",
                 "native": "\u5f7c\u65b9\u304b\u3089",
                 "romaji": "Kanata Kara"
-            }
-        },
-        {
-            "id": 209502,
-            "idMal": 63754,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1797944400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg"
-            },
-            "title": {
-                "userPreferred": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-                "native": "\u5869\u5bfe\u5fdc\u306e\u4f50\u85e4\u3055\u3093\u304c\u4ffa\u306b\u3060\u3051\u7518\u3044",
-                "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai"
             }
         },
         {
@@ -1195,8 +1110,8 @@
             "id": 214974,
             "idMal": 62218,
             "nextAiringEpisode": {
-                "episode": 27,
-                "airingAt": 1797991200
+                "episode": 28,
+                "airingAt": 1798077600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
@@ -1297,8 +1212,8 @@
             "id": 218008,
             "idMal": null,
             "nextAiringEpisode": {
-                "episode": 20,
-                "airingAt": 1797977160
+                "episode": 21,
+                "airingAt": 1799186760
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218008-pDrQDUyfAnm6.jpg",
