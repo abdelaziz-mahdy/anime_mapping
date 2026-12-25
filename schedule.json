@@ -1,5 +1,5 @@
 {
-    "__version__": 1005,
+    "__version__": 1006,
     "data": [
         {
             "id": 21,
@@ -240,23 +240,6 @@
             }
         },
         {
-            "id": 180136,
-            "idMal": 59741,
-            "nextAiringEpisode": {
-                "episode": 26,
-                "airingAt": 1798125960
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg"
-            },
-            "title": {
-                "userPreferred": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-                "native": "\u8ffd\u653e\u3055\u308c\u305f\u8ee2\u751f\u91cd\u9a0e\u58eb\u306f\u30b2\u30fc\u30e0\u77e5\u8b58\u3067\u7121\u53cc\u3059\u308b",
-                "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
-            }
-        },
-        {
             "id": 183231,
             "idMal": 60153,
             "nextAiringEpisode": {
@@ -356,23 +339,6 @@
                 "userPreferred": "Battle Spirits [Re] Zekkai no Kuu",
                 "native": "Battle Spirits [Re] \u7d76\u754c\u306e\u7a7a",
                 "romaji": "Battle Spirits [Re] Zekkai no Kuu"
-            }
-        },
-        {
-            "id": 188034,
-            "idMal": 61227,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798122600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188034-oRwVKBMezOOk.jpg"
-            },
-            "title": {
-                "userPreferred": "Girls und Panzer: Motto Love Love Sakusen desu!",
-                "native": "\u30ac\u30fc\u30eb\u30ba\uff06\u30d1\u30f3\u30c4\u30a1\u30fc \u3082\u3063\u3068\u3089\u3076\u3089\u3076\u4f5c\u6226\u3067\u3059\uff01",
-                "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!"
             }
         },
         {
@@ -529,23 +495,6 @@
             }
         },
         {
-            "id": 199594,
-            "idMal": 62615,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798124400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg"
-            },
-            "title": {
-                "userPreferred": "Tetsuryou! meet with Tetsudou Musume",
-                "native": "\u3066\u3064\u308a\u3087\u30fc\uff01meet with \u9244\u9053\u3080\u3059\u3081",
-                "romaji": "Tetsuryou! meet with Tetsudou Musume"
-            }
-        },
-        {
             "id": 202282,
             "idMal": 60348,
             "nextAiringEpisode": {
@@ -566,8 +515,8 @@
             "id": 202846,
             "idMal": 62958,
             "nextAiringEpisode": {
-                "episode": 3,
-                "airingAt": 1798167600
+                "episode": 4,
+                "airingAt": 1798772400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
@@ -685,8 +634,8 @@
             "id": 204656,
             "idMal": 63151,
             "nextAiringEpisode": {
-                "episode": 52,
-                "airingAt": 1798550700
+                "episode": 53,
+                "airingAt": 1798585200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
@@ -852,23 +801,6 @@
             }
         },
         {
-            "id": 212503,
-            "idMal": 64254,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798133280
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg"
-            },
-            "title": {
-                "userPreferred": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-                "native": "\u51b0\u5263\u306e\u9b54\u8853\u5e2b\u304c\u4e16\u754c\u3092\u7d71\u3079\u308b\u2161",
-                "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II"
-            }
-        },
-        {
             "id": 212799,
             "idMal": 64326,
             "nextAiringEpisode": {
@@ -971,23 +903,6 @@
             }
         },
         {
-            "id": 213805,
-            "idMal": 64534,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798124160
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png"
-            },
-            "title": {
-                "userPreferred": "Koori no Jouheki 2nd Season",
-                "native": "\u6c37\u306e\u57ce\u58c1 \u7b2c2\u671f",
-                "romaji": "Koori no Jouheki 2nd Season"
-            }
-        },
-        {
             "id": 214260,
             "idMal": 61619,
             "nextAiringEpisode": {
@@ -1002,23 +917,6 @@
                 "userPreferred": "Zeri Feisheng",
                 "native": "\u62e9\u65e5\u98de\u5347",
                 "romaji": "Zeri Feisheng"
-            }
-        },
-        {
-            "id": 214593,
-            "idMal": 64717,
-            "nextAiringEpisode": {
-                "episode": 24,
-                "airingAt": 1798124400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214593-WZ0HaPSRae2E.png"
-            },
-            "title": {
-                "userPreferred": "Yuusanchi! from Yuuhachi",
-                "native": "\u3086\u3046\u3055\u3093\u3061\uff01from \u904a\u30cf\u3061",
-                "romaji": "Yuusanchi! from Yuuhachi"
             }
         },
         {
@@ -1110,8 +1008,8 @@
             "id": 217624,
             "idMal": 65095,
             "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798104600
+                "episode": 14,
+                "airingAt": 1798709400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
