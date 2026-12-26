@@ -1,6 +1,26 @@
 import requests
 import time
 
+# What catalog.json needs about a show (see catalog.py).
+CATALOG_FIELDS = """
+        fragment Catalog on Media {
+          isAdult
+          format
+          status
+          episodes
+          duration
+          season
+          seasonYear
+          averageScore
+          genres
+          tags { name }
+          relations {
+            edges { relationType node { idMal type } }
+          }
+        }
+"""
+
+
 class AnilistSchedule:
     def __init__(self,client):
         self.base_url = "https://graphql.anilist.co"
@@ -65,12 +85,17 @@ class AnilistSchedule:
                 native
                 romaji
               }
+              # For catalog.json only; get_schedule.py keeps these out of
+              # schedule.json.
+              ...Catalog
             }
           }
         }
         """
 
+        query += CATALOG_FIELDS
         results = []
+        self.all_media = []
         page = 1
         has_next_page = True
 
@@ -78,6 +103,7 @@ class AnilistSchedule:
             variables = {"page": page, "perPage": 100}
             data = self.make_request(query, variables)
             if data:
+                self.all_media.extend(data['data']['Page']['media'])
                 # Filter out entries where nextAiringEpisode is not null
                 filtered_media = [media for media in data['data']['Page']['media'] if media['nextAiringEpisode'] is not None]
                 results.extend(filtered_media)

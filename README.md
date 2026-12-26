@@ -37,3 +37,7 @@ Known mirror domains for gogoanime.
 
 ## *_version.json
 Each file has a matching `<name>_version.json` holding its `__version__`. Fetch it first and download the full file only when the version changed.
+
+
+## catalog.json
+has about 18,000 shows with tags, a score and links between seasons, in a compact format described in `scripts/catalog.py`. The schedule job adds currently airing shows once a week, from the request it already makes. Based on [anime-offline-database](https://github.com/manami-project/anime-offline-database), see [CATALOG_LICENSE.md](CATALOG_LICENSE.md)
