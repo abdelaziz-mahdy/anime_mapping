@@ -1,12 +1,12 @@
 {
-    "__version__": 1006,
+    "__version__": 1007,
     "data": [
         {
             "id": 21,
             "idMal": 21,
             "nextAiringEpisode": {
                 "episode": 1181,
-                "airingAt": 1798985760
+                "airingAt": 1806840000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
@@ -141,8 +141,8 @@
             "id": 137683,
             "idMal": 51836,
             "nextAiringEpisode": {
-                "episode": 185,
-                "airingAt": 1798250400
+                "episode": 186,
+                "airingAt": 1798855200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
@@ -192,8 +192,8 @@
             "id": 165159,
             "idMal": 56566,
             "nextAiringEpisode": {
-                "episode": 146,
-                "airingAt": 1798192800
+                "episode": 147,
+                "airingAt": 1806660000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
@@ -203,23 +203,6 @@
                 "userPreferred": "BEYBLADE X",
                 "native": "BEYBLADE X",
                 "romaji": "BEYBLADE X"
-            }
-        },
-        {
-            "id": 178083,
-            "idMal": 59088,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798215780
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg"
-            },
-            "title": {
-                "userPreferred": "Tokyo Revengers: Santen Sensou-hen",
-                "native": "\u6771\u4eac\u30ea\u30d9\u30f3\u30b8\u30e3\u30fc\u30ba \u4e09\u5929\u6226\u4e89\u7de8",
-                "romaji": "Tokyo Revengers: Santen Sensou-hen"
             }
         },
         {
@@ -243,8 +226,8 @@
             "id": 183231,
             "idMal": 60153,
             "nextAiringEpisode": {
-                "episode": 38,
-                "airingAt": 1798244760
+                "episode": 39,
+                "airingAt": 1798849560
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
@@ -288,23 +271,6 @@
                 "userPreferred": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
                 "native": "\u76ee\u899a\u3081\u305f\u3089\u6700\u5f37\u88c5\u5099\u3068\u5b87\u5b99\u8239\u6301\u3061\u3060\u3063\u305f\u306e\u3067\u3001\u4e00\u6238\u5efa\u3066\u76ee\u6307\u3057\u3066\u50ad\u5175\u3068\u3057\u3066\u81ea\u7531\u306b\u751f\u304d\u305f\u3044",
                 "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai"
-            }
-        },
-        {
-            "id": 186742,
-            "idMal": 61014,
-            "nextAiringEpisode": {
-                "episode": 11,
-                "airingAt": 1798205400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png"
-            },
-            "title": {
-                "userPreferred": "Toaru Anbu no ITEM",
-                "native": "\u3068\u3042\u308b\u6697\u90e8\u306e\u5c11\u5973\u5171\u68f2",
-                "romaji": "Toaru Anbu no ITEM"
             }
         },
         {
@@ -390,23 +356,6 @@
                 "userPreferred": "Seitokai ni mo Ana wa Aru!",
                 "native": "\u751f\u5f92\u4f1a\u306b\u3082\u7a74\u306f\u3042\u308b\uff01",
                 "romaji": "Seitokai ni mo Ana wa Aru!"
-            }
-        },
-        {
-            "id": 194207,
-            "idMal": 62039,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798191600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194207-7n4M6jOwLdcF.jpg"
-            },
-            "title": {
-                "userPreferred": "Pan Dorobou",
-                "native": "\u30d1\u30f3\u3069\u308d\u307c\u3046",
-                "romaji": "Pan Dorobou"
             }
         },
         {
@@ -532,8 +481,8 @@
             "id": 202851,
             "idMal": 63240,
             "nextAiringEpisode": {
-                "episode": 30,
-                "airingAt": 1798254000
+                "episode": 31,
+                "airingAt": 1798858800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg",
@@ -566,8 +515,8 @@
             "id": 203275,
             "idMal": 63045,
             "nextAiringEpisode": {
-                "episode": 9,
-                "airingAt": 1798200000
+                "episode": 10,
+                "airingAt": 1798804800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
@@ -679,23 +628,6 @@
                 "userPreferred": "Huo Wang",
                 "native": "\u706b\u65fa",
                 "romaji": "Huo Wang"
-            }
-        },
-        {
-            "id": 205909,
-            "idMal": 63293,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798209000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg"
-            },
-            "title": {
-                "userPreferred": "Hotaru no Yomeiri",
-                "native": "\u30db\u30bf\u30eb\u306e\u5ac1\u5165\u308a",
-                "romaji": "Hotaru no Yomeiri"
             }
         },
         {
@@ -906,8 +838,8 @@
             "id": 214260,
             "idMal": 61619,
             "nextAiringEpisode": {
-                "episode": 26,
-                "airingAt": 1798246800
+                "episode": 27,
+                "airingAt": 1798851600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg",
@@ -917,23 +849,6 @@
                 "userPreferred": "Zeri Feisheng",
                 "native": "\u62e9\u65e5\u98de\u5347",
                 "romaji": "Zeri Feisheng"
-            }
-        },
-        {
-            "id": 214703,
-            "idMal": 64718,
-            "nextAiringEpisode": {
-                "episode": 14,
-                "airingAt": 1798239600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214703-iXoaVH6UkiZd.png"
-            },
-            "title": {
-                "userPreferred": "Ghost Meets Gal!",
-                "native": "\u3054\u30fc\u3059\u3068\u30fb\u307f\u30fc\u3064\u30fb\u304e\u3083\u308b\uff01",
-                "romaji": "Ghost Meets Gal!"
             }
         },
         {
@@ -1019,6 +934,23 @@
                 "userPreferred": "PetitCure: Precure Fairies Season 4",
                 "native": "\u3077\u3061\u304d\u3085\u3042\uff5ePrecure Fairies\uff5e \u30b7\u30fc\u30ba\u30f34",
                 "romaji": "PetitCure: Precure Fairies Season 4"
+            }
+        },
+        {
+            "id": 217787,
+            "idMal": 65466,
+            "nextAiringEpisode": {
+                "episode": 12,
+                "airingAt": 1798333200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg"
+            },
+            "title": {
+                "userPreferred": "Pop Pap Polters",
+                "native": "\u30dd\u30c3\u30d7\u30d1\u30c3\u30d7\u30dd\u30eb\u30bf\u30fc\u30ba",
+                "romaji": "Pop Pap Polters"
             }
         },
         {
