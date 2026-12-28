@@ -2,8 +2,9 @@
 
 Base data comes from manami-project's anime-offline-database (ODbL 1.0, see
 CATALOG_LICENSE.md), imported once with import_offline_database.py. That
-project is archived, so get_schedule.py adds the shows airing now, once a
-week, from the request it already makes every day.
+project is archived, so get_schedule.py adds the shows airing now and the ones
+starting in the next months, once a week, from the answers it already gets
+every day.
 
 Format, kept small because clients download it:
 
