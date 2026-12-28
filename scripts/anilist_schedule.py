@@ -1,3 +1,5 @@
+from datetime import timedelta
+
 import requests
 import time
 
@@ -114,4 +116,78 @@ class AnilistSchedule:
                 break
         print("Finished fetching data from AniList. total: ", len(results))
         return results
+
+    def get_upcoming_from_anilist(self, today, days=120):
+        """Series that start in the next [days] days, soonest first. Two to
+        four small requests. Raises when a page can't be read, so a list with
+        a hole in it is never returned."""
+        query = """
+        query Q ($page: Int, $after: FuzzyDateInt, $before: FuzzyDateInt) {
+          Page(page: $page, perPage: 50) {
+            pageInfo {
+              hasNextPage
+            }
+            media(sort: START_DATE, type: ANIME, isAdult: false,
+                  status: NOT_YET_RELEASED, format_in: [TV, TV_SHORT, ONA],
+                  startDate_greater: $after, startDate_lesser: $before) {
+              id
+              idMal
+              nextAiringEpisode {
+                episode
+                airingAt
+              }
+              startDate {
+                year
+                month
+                day
+              }
+              coverImage {
+                large
+                extraLarge
+              }
+              title {
+                userPreferred
+                native
+                romaji
+              }
+              ...Catalog
+            }
+          }
+        }
+        """ + CATALOG_FIELDS
+        results = []
+        for after, before in date_windows(today, today + timedelta(days=days)):
+            page = 1
+            while True:
+                data = self.make_request(
+                    query, {"page": page, "after": after, "before": before})
+                found = data["data"]["Page"]
+                results += [m for m in found["media"] if m["idMal"]]
+                if not found["pageInfo"]["hasNextPage"]:
+                    break
+                page += 1
+        for media in results:
+            media["remake"] = is_remake(media)
+        return results
+
+
+def date_windows(first, last):
+    """AniList dates as numbers (20270105), one window per year. A date that
+    is only a year (20270000) sorts before January, so a window that ran over
+    New Year would bring every show with no date yet."""
+    windows = []
+    for year in range(first.year, last.year + 1):
+        after = (int(first.strftime("%Y%m%d")) - 1 if year == first.year
+                 else year * 10000 + 99)
+        before = (int(last.strftime("%Y%m%d")) + 1 if year == last.year
+                  else (year + 1) * 10000)
+        windows.append((after, before))
+    return windows
+
+
+def is_remake(media):
+    """Another version of an anime, and not a later season of one."""
+    links = {e["relationType"] for e in media["relations"]["edges"]
+             if e["node"].get("type") == "ANIME"}
+    return "ALTERNATIVE" in links and not links & {"PREQUEL", "PARENT"}
 
