@@ -1,5 +1,5 @@
 {
-    "__version__": 1008,
+    "__version__": 1009,
     "data": [
         {
             "id": 21,
@@ -56,8 +56,8 @@
             "id": 2406,
             "idMal": 2406,
             "nextAiringEpisode": {
-                "episode": 2864,
-                "airingAt": 1798363800
+                "episode": 2865,
+                "airingAt": 1798968600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
@@ -90,8 +90,8 @@
             "id": 118123,
             "idMal": 44042,
             "nextAiringEpisode": {
-                "episode": 398,
-                "airingAt": 1798362000
+                "episode": 399,
+                "airingAt": 1798966800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
@@ -124,8 +124,8 @@
             "id": 137653,
             "idMal": 55809,
             "nextAiringEpisode": {
-                "episode": 173,
-                "airingAt": 1798423200
+                "episode": 174,
+                "airingAt": 1799028000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
@@ -257,23 +257,6 @@
             }
         },
         {
-            "id": 186541,
-            "idMal": 60948,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798374600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg"
-            },
-            "title": {
-                "userPreferred": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-                "native": "\u76ee\u899a\u3081\u305f\u3089\u6700\u5f37\u88c5\u5099\u3068\u5b87\u5b99\u8239\u6301\u3061\u3060\u3063\u305f\u306e\u3067\u3001\u4e00\u6238\u5efa\u3066\u76ee\u6307\u3057\u3066\u50ad\u5175\u3068\u3057\u3066\u81ea\u7531\u306b\u751f\u304d\u305f\u3044",
-                "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai"
-            }
-        },
-        {
             "id": 187316,
             "idMal": 61140,
             "nextAiringEpisode": {
@@ -325,23 +308,6 @@
             }
         },
         {
-            "id": 189123,
-            "idMal": 61323,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798356600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg"
-            },
-            "title": {
-                "userPreferred": "Ao no Hako Season 2",
-                "native": "\u30a2\u30aa\u306e\u30cf\u30b3 Season\uff12",
-                "romaji": "Ao no Hako Season 2"
-            }
-        },
-        {
             "id": 199409,
             "idMal": 62248,
             "nextAiringEpisode": {
@@ -356,23 +322,6 @@
                 "userPreferred": "Yi Nian Yongheng 4",
                 "native": "\u4e00\u5ff5\u6c38\u6052 \u7b2c\u56db\u5b63",
                 "romaji": "Yi Nian Yongheng 4"
-            }
-        },
-        {
-            "id": 199426,
-            "idMal": 62590,
-            "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798382700
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg"
-            },
-            "title": {
-                "userPreferred": "Hotel Inhumans 2nd Season",
-                "native": "\u30db\u30c6\u30eb\u30fb\u30a4\u30f3\u30d2\u30e5\u30fc\u30de\u30f3\u30ba \u7b2c2\u671f",
-                "romaji": "Hotel Inhumans 2nd Season"
             }
         },
         {
@@ -512,23 +461,6 @@
             }
         },
         {
-            "id": 205896,
-            "idMal": 63292,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798381800
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg"
-            },
-            "title": {
-                "userPreferred": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-                "native": "\u4fe1\u8005\u30bc\u30ed\u306e\u5973\u795e\u30b5\u30de\u3068\u59cb\u3081\u308b\u7570\u4e16\u754c\u653b\u7565",
-                "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
-            }
-        },
-        {
             "id": 205907,
             "idMal": 59637,
             "nextAiringEpisode": {
@@ -600,8 +532,8 @@
             "id": 206814,
             "idMal": 63367,
             "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798380900
+                "episode": 13,
+                "airingAt": 1799590500
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
@@ -652,7 +584,7 @@
             "idMal": 64326,
             "nextAiringEpisode": {
                 "episode": 13,
-                "airingAt": 1798881900
+                "airingAt": 1799486700
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
@@ -662,23 +594,6 @@
                 "userPreferred": "Marronnier Oukoku no Shichinin no Kishi",
                 "native": "\u30de\u30ed\u30cb\u30a8\u738b\u56fd\u306e\u4e03\u4eba\u306e\u9a0e\u58eb",
                 "romaji": "Marronnier Oukoku no Shichinin no Kishi"
-            }
-        },
-        {
-            "id": 213188,
-            "idMal": 64388,
-            "nextAiringEpisode": {
-                "episode": 30,
-                "airingAt": 1798509600
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213188-zwmmMVqqUjh8.png"
-            },
-            "title": {
-                "userPreferred": "Jueshi Zhan Hun 2",
-                "native": "\u7edd\u4e16\u6218\u9b42 \u7b2c2\u5b63",
-                "romaji": "Jueshi Zhan Hun 2"
             }
         },
         {
@@ -713,40 +628,6 @@
                 "userPreferred": "Guangyin Zhi Wai 2",
                 "native": "\u5149\u9634\u4e4b\u59162",
                 "romaji": "Guangyin Zhi Wai 2"
-            }
-        },
-        {
-            "id": 213657,
-            "idMal": 64503,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798358400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg"
-            },
-            "title": {
-                "userPreferred": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-                "native": "\u591c\u685c\u3055\u3093\u3061\u306e\u5927\u4f5c\u6226 \u7b2c2\u671f \u7b2c2\u30af\u30fc\u30eb",
-                "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
-            }
-        },
-        {
-            "id": 213658,
-            "idMal": 64505,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798360200
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png"
-            },
-            "title": {
-                "userPreferred": "Diamond no Ace act II: Second Season Part 2",
-                "native": "\u30c0\u30a4\u30e4\u306eA act\u2161 -Second Season- \u7b2c2\u30af\u30fc\u30eb",
-                "romaji": "Diamond no Ace act II: Second Season Part 2"
             }
         },
         {
@@ -787,8 +668,8 @@
             "id": 215835,
             "idMal": 64867,
             "nextAiringEpisode": {
-                "episode": 13,
-                "airingAt": 1798372800
+                "episode": 14,
+                "airingAt": 1798977600
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
@@ -900,6 +781,23 @@
                 "userPreferred": "Hotaru no Yomeiri: Choitashi",
                 "native": "\u30db\u30bf\u30eb\u306e\u5ac1\u5165\u308a \u3061\u3087\u3044\u305f\u3057",
                 "romaji": "Hotaru no Yomeiri: Choitashi"
+            }
+        },
+        {
+            "id": 219548,
+            "idMal": 65323,
+            "nextAiringEpisode": {
+                "episode": 8,
+                "airingAt": 1799418600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg"
+            },
+            "title": {
+                "userPreferred": "Spirit Circle",
+                "native": "\u30b9\u30d4\u30ea\u30c3\u30c8\u30b5\u30fc\u30af\u30eb",
+                "romaji": "Spirit Circle"
             }
         }
     ]
