@@ -1,5 +1,5 @@
 {
-    "__version__": 1009,
+    "__version__": 1010,
     "data": [
         {
             "id": 21,
@@ -410,23 +410,6 @@
             }
         },
         {
-            "id": 204011,
-            "idMal": 63098,
-            "nextAiringEpisode": {
-                "episode": 10,
-                "airingAt": 1798466400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg"
-            },
-            "title": {
-                "userPreferred": "PSY\u042fEN",
-                "native": "PSYREN -\u30b5\u30a4\u30ec\u30f3-",
-                "romaji": "PSY\u042fEN"
-            }
-        },
-        {
             "id": 204269,
             "idMal": 63125,
             "nextAiringEpisode": {
@@ -767,23 +750,6 @@
             }
         },
         {
-            "id": 218938,
-            "idMal": 65184,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798448400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218938-i29Q90gbQcZQ.png"
-            },
-            "title": {
-                "userPreferred": "Hotaru no Yomeiri: Choitashi",
-                "native": "\u30db\u30bf\u30eb\u306e\u5ac1\u5165\u308a \u3061\u3087\u3044\u305f\u3057",
-                "romaji": "Hotaru no Yomeiri: Choitashi"
-            }
-        },
-        {
             "id": 219548,
             "idMal": 65323,
             "nextAiringEpisode": {
@@ -799,6 +765,2464 @@
                 "native": "\u30b9\u30d4\u30ea\u30c3\u30c8\u30b5\u30fc\u30af\u30eb",
                 "romaji": "Spirit Circle"
             }
+        }
+    ],
+    "upcoming": [
+        {
+            "id": 202503,
+            "idMal": 62978,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798642800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png"
+            },
+            "title": {
+                "userPreferred": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+                "native": "\u9b54\u8853\u3092\u6975\u3081\u3066\u65c5\u306b\u51fa\u305f\u8ee2\u751f\u30a8\u30eb\u30d5\u3001\u6301\u3066\u4f59\u3057\u305f\u5bff\u547d\u3067\u751f\u3051\u308b\u4f1d\u8aac\u3068\u306a\u308b",
+                "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+            },
+            "startDate": {
+                "year": 2026,
+                "month": 12,
+                "day": 31
+            },
+            "remake": false
+        },
+        {
+            "id": 213497,
+            "idMal": 64467,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798727400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg"
+            },
+            "title": {
+                "userPreferred": "Sudachi no Maoujou",
+                "native": "\u3059\u3060\u3061\u306e\u9b54\u738b\u57ce",
+                "romaji": "Sudachi no Maoujou"
+            },
+            "startDate": {
+                "year": 2026,
+                "month": 12,
+                "day": 31
+            },
+            "remake": false
+        },
+        {
+            "id": 207782,
+            "idMal": 63476,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798810200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg"
+            },
+            "title": {
+                "userPreferred": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+                "native": "\u304a\u30c7\u30d6\u60aa\u5973\u306b\u8ee2\u751f\u3057\u305f\u3089\u3001\u306a\u305c\u304b\u30e9\u30b9\u30dc\u30b9\u738b\u5b50\u69d8\u306b\u57f7\u7740\u3055\u308c\u3066\u3044\u307e\u3059",
+                "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 1
+            },
+            "remake": false
+        },
+        {
+            "id": 219924,
+            "idMal": 65451,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798794000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219924-QcWVi4SqWsXm.jpg"
+            },
+            "title": {
+                "userPreferred": "Atashinchi NEXT 3",
+                "native": "\u3042\u305f\u3057\u30f3\u3061NEXT 3",
+                "romaji": "Atashinchi NEXT 3"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 1
+            },
+            "remake": false
+        },
+        {
+            "id": 174427,
+            "idMal": 57990,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798819200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg"
+            },
+            "title": {
+                "userPreferred": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+                "native": "\u30be\u30f3\u30d3\u306e\u3042\u3075\u308c\u305f\u4e16\u754c\u3067\u4ffa\u3060\u3051\u304c\u8972\u308f\u308c\u306a\u3044",
+                "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 2
+            },
+            "remake": false
+        },
+        {
+            "id": 217008,
+            "idMal": 65053,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798822800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217008-F5nigq5dj2hI.png"
+            },
+            "title": {
+                "userPreferred": "Shin Oishinbo",
+                "native": "\u65b0 \u7f8e\u5473\u3057\u3093\u307c",
+                "romaji": "Shin Oishinbo"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 2
+            },
+            "remake": true
+        },
+        {
+            "id": 186741,
+            "idMal": 61015,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798986600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg"
+            },
+            "title": {
+                "userPreferred": "Himekishi-sama no Himo",
+                "native": "\u59eb\u9a0e\u58eb\u69d8\u306e\u30d2\u30e2",
+                "romaji": "Himekishi-sama no Himo"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 3
+            },
+            "remake": false
+        },
+        {
+            "id": 214969,
+            "idMal": 64782,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798984800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg"
+            },
+            "title": {
+                "userPreferred": "Akazukin, Tabi no Tochuu de Shitai to Deau.",
+                "native": "\u8d64\u305a\u304d\u3093\u3001\u65c5\u306e\u9014\u4e2d\u3067\u6b7b\u4f53\u3068\u51fa\u4f1a\u3046\u3002",
+                "romaji": "Akazukin, Tabi no Tochuu de Shitai to Deau."
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 3
+            },
+            "remake": false
+        },
+        {
+            "id": 206798,
+            "idMal": 63350,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798992300
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png"
+            },
+            "title": {
+                "userPreferred": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+                "native": "\u540c\u5c45\u3057\u3066\u3044\u308b\u5263\u8056\u306e\u5973\u5e2b\u5320\u304b\u3099\u53ef\u611b\u3059\u304d\u3099\u3066\u6bce\u65e5\u5e78\u305b\u3066\u3099\u3059",
+                "romaji": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 4
+            },
+            "remake": false
+        },
+        {
+            "id": 207251,
+            "idMal": 63419,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799071200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg"
+            },
+            "title": {
+                "userPreferred": "Mairimashita! Iruma-kun: if Episode of Mafia",
+                "native": "\u9b54\u5165\u308a\u307e\u3057\u305f\uff01\u5165\u9593\u304f\u3093 if Episode of \u9b54\u30d5\u30a3\u30a2",
+                "romaji": "Mairimashita! Iruma-kun: if Episode of Mafia"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 4
+            },
+            "remake": false
+        },
+        {
+            "id": 209661,
+            "idMal": 63763,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209661-zEjpDrMrMWw7.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-zEjpDrMrMWw7.png"
+            },
+            "title": {
+                "userPreferred": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made",
+                "native": "\u96d1\u7528\u4ed8\u4e0e\u8853\u5e2b\u304c\u81ea\u5206\u306e\u6700\u5f37\u306b\u6c17\u4ed8\u304f\u307e\u3067",
+                "romaji": "Zatsuyou Fuyojutsu-shi ga Jibun no Saikyou ni Kizuku Made"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 4
+            },
+            "remake": false
+        },
+        {
+            "id": 219621,
+            "idMal": 65326,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798992300
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg"
+            },
+            "title": {
+                "userPreferred": "Hagure Idol: Jigoku-hen",
+                "native": "\u306f\u3050\u308c\u30a2\u30a4\u30c9\u30eb \u5730\u7344\u5909",
+                "romaji": "Hagure Idol: Jigoku-hen"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 4
+            },
+            "remake": false
+        },
+        {
+            "id": 199590,
+            "idMal": 62605,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799157600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199590-bqlV0VQajBkN.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg"
+            },
+            "title": {
+                "userPreferred": "Matsurika Kanriden",
+                "native": "\u8309\u8389\u82b1\u5b98\u540f\u4f1d",
+                "romaji": "Matsurika Kanriden"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 5
+            },
+            "remake": false
+        },
+        {
+            "id": 205430,
+            "idMal": 63256,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799074800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png"
+            },
+            "title": {
+                "userPreferred": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
+                "native": "\u5192\u967a\u8005\u30e9\u30a4\u30bb\u30f3\u30b9\u3092\u5265\u596a\u3055\u308c\u305f\u304a\u3063\u3055\u3093\u3060\u3051\u3069\u3001\u611b\u5a18\u304c\u3067\u304d\u305f\u306e\u3067\u306e\u3093\u3073\u308a\u4eba\u751f\u3092\u8b33\u6b4c\u3059\u308b",
+                "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 5
+            },
+            "remake": false
+        },
+        {
+            "id": 213752,
+            "idMal": 64524,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799157600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-YfDpYySkg9ZM.jpg"
+            },
+            "title": {
+                "userPreferred": "MARRIAGETOXIN 2nd Season",
+                "native": "\u30de\u30ea\u30c3\u30b8\u30c8\u30ad\u30b7\u30f3 \u7b2c2\u671f",
+                "romaji": "MARRIAGETOXIN 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 5
+            },
+            "remake": false
+        },
+        {
+            "id": 173334,
+            "idMal": 57821,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799196840
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-swSZ8tepzbOw.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-swSZ8tepzbOw.jpg"
+            },
+            "title": {
+                "userPreferred": "Wanpaku! Touken Ranbu",
+                "native": "\u308f\u3093\u3071\u304f\uff01\u5200\u5263\u4e71\u821e",
+                "romaji": "Wanpaku! Touken Ranbu"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 188892,
+            "idMal": 61304,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799161200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png"
+            },
+            "title": {
+                "userPreferred": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season",
+                "native": "\u9ed2\u5ca9\u30e1\u30c0\u30ab\u306b\u79c1\u306e\u53ef\u611b\u3044\u304c\u901a\u3058\u306a\u3044 \u7b2c2\u671f",
+                "romaji": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 197619,
+            "idMal": 62311,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799244000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png"
+            },
+            "title": {
+                "userPreferred": "Kekkaishi no Ichirinka",
+                "native": "\u7d50\u754c\u5e2b\u306e\u4e00\u8f2a\u83ef",
+                "romaji": "Kekkaishi no Ichirinka"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 197620,
+            "idMal": 65066,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799242200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png"
+            },
+            "title": {
+                "userPreferred": "SEKIRO: NO DEFEAT",
+                "native": "SEKIRO: NO DEFEAT",
+                "romaji": "SEKIRO: NO DEFEAT"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 209221,
+            "idMal": 63730,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799240400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209221-QBpwh553rVNr.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png"
+            },
+            "title": {
+                "userPreferred": "Isekai Tensei Soudouki",
+                "native": "\u7570\u4e16\u754c\u8ee2\u751f\u9a12\u52d5\u8a18",
+                "romaji": "Isekai Tensei Soudouki"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 213498,
+            "idMal": 64466,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799598540
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-VzyfUSSa1eTx.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png"
+            },
+            "title": {
+                "userPreferred": "Nabe ni Dangan wo Ukenagara",
+                "native": "\u934b\u306b\u5f3e\u4e38\u3092\u53d7\u3051\u306a\u304c\u3089",
+                "romaji": "Nabe ni Dangan wo Ukenagara"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 6
+            },
+            "remake": false
+        },
+        {
+            "id": 194030,
+            "idMal": 61756,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799324700
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg"
+            },
+            "title": {
+                "userPreferred": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+                "native": "\u30ac\u30c1\u30e3\u3092\u56de\u3057\u3066\u4ef2\u9593\u3092\u5897\u3084\u3059 \u6700\u5f37\u306e\u7f8e\u5c11\u5973\u8ecd\u56e3\u3092\u4f5c\u308a\u4e0a\u3052\u308d",
+                "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 7
+            },
+            "remake": false
+        },
+        {
+            "id": 200578,
+            "idMal": 62808,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799325000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200578-F1U6GNXA0p3l.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png"
+            },
+            "title": {
+                "userPreferred": "Isshiki-san wa Koi wo Shiritai.",
+                "native": "\u4e00\u5f0f\u3055\u3093\u306f\u604b\u3092\u77e5\u308a\u305f\u3044\u3002",
+                "romaji": "Isshiki-san wa Koi wo Shiritai."
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 7
+            },
+            "remake": false
+        },
+        {
+            "id": 214055,
+            "idMal": 64608,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799332200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214055-TiRmRTuElSJb.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg"
+            },
+            "title": {
+                "userPreferred": "Toratsugumi: Tsugumi Project",
+                "native": "\u864e\u9dab\u3000\uff0d\uff34\uff33\uff35\uff27\uff35\uff2d\uff29\u3000\uff30\uff32\uff2f\uff2a\uff25\uff23\uff34\uff0d",
+                "romaji": "Toratsugumi: Tsugumi Project"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 7
+            },
+            "remake": false
+        },
+        {
+            "id": 216624,
+            "idMal": 64950,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799250300
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png"
+            },
+            "title": {
+                "userPreferred": "Shishite Ikiru SSS-kyuu Hunter",
+                "native": "\u6b7b\u3057\u3066\u751f\u304d\u308bSSS\u7d1a\u30cf\u30f3\u30bf\u30fc",
+                "romaji": "Shishite Ikiru SSS-kyuu Hunter"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 7
+            },
+            "remake": false
+        },
+        {
+            "id": 220422,
+            "idMal": 65584,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799326500
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220422-82UpI3c4CIPS.jpg"
+            },
+            "title": {
+                "userPreferred": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+                "native": "\u30e2\u30d6\u9854\u4ee4\u5b22\uff5e\u4e59\u5973\u30b2\u30fc\u4e16\u754c\u306e\u60aa\u5f79\u4ee4\u5b22\u306b\u8ee2\u751f\u3057\u305f\u306e\u306b\u3069\u3046\u3057\u3066\u3053\u3046\u306a\u3063\u305f\uff5e",
+                "romaji": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 7
+            },
+            "remake": false
+        },
+        {
+            "id": 183960,
+            "idMal": 60253,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799335800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-XTQoLFgmd8KL.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-XTQoLFgmd8KL.png"
+            },
+            "title": {
+                "userPreferred": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+                "native": "\u7570\u4e16\u754c\u30de\u30f3\u30c1\u30ad\u30f3 \u2015HP1\u306e\u307e\u307e\u3067\u6700\u5f37\u6700\u901f\u30c0\u30f3\u30b8\u30e7\u30f3\u653b\u7565\u2015",
+                "romaji": "Isekai Munchkin: HP 1 no Mama de Saikyou Saisoku Dungeon Kouryaku"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 186822,
+            "idMal": 61035,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799419500
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png"
+            },
+            "title": {
+                "userPreferred": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+                "native": "\u6c17\u306b\u306a\u3063\u3066\u308b\u4eba\u304c\u7537\u3058\u3083\u306a\u304b\u3063\u305f",
+                "romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 204579,
+            "idMal": 63174,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799335560
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204579-2MZs9F70Fp2M.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png"
+            },
+            "title": {
+                "userPreferred": "Jirai nan desu ka? Chihara-san",
+                "native": "\u5730\u96f7\u306a\u3093\u3067\u3059\u304b\uff1f\u5730\u539f\u3055\u3093",
+                "romaji": "Jirai nan desu ka? Chihara-san"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 208766,
+            "idMal": 63640,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799418600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg"
+            },
+            "title": {
+                "userPreferred": "Bless",
+                "native": "\u30d6\u30ec\u30b9",
+                "romaji": "Bless"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 216404,
+            "idMal": 64906,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799341200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216404-FnJwb9h3Bn0Y.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216404-FnJwb9h3Bn0Y.jpg"
+            },
+            "title": {
+                "userPreferred": "Aoharu Once More",
+                "native": "\u30a2\u30aa\u30cf\u30eb\u30fb\u30ef\u30f3\u30b9\u30e2\u30a2",
+                "romaji": "Aoharu Once More"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 219866,
+            "idMal": 65437,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799334000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219866-c3SfrQJC1B4c.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219866-c3SfrQJC1B4c.png"
+            },
+            "title": {
+                "userPreferred": "Isekai Douraku ni Akitara",
+                "native": "\u7570\u4e16\u754c\u9053\u697d\u306b\u98fd\u304d\u305f\u3089",
+                "romaji": "Isekai Douraku ni Akitara"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 8
+            },
+            "remake": false
+        },
+        {
+            "id": 189121,
+            "idMal": 61324,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799421300
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png"
+            },
+            "title": {
+                "userPreferred": "BanG Dream! MyGO!!!!! // Ave Mujica",
+                "native": "BanG Dream! MyGO!!!!! // Ave Mujica",
+                "romaji": "BanG Dream! MyGO!!!!! // Ave Mujica"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 196333,
+            "idMal": 62100,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799505900
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx196333-HRmwgn8j8tvi.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg"
+            },
+            "title": {
+                "userPreferred": "Hirayasumi",
+                "native": "\u3072\u3089\u3084\u3059\u307f",
+                "romaji": "Hirayasumi"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 199337,
+            "idMal": 62580,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799483400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199337-ZGs9fsoxYT6N.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg"
+            },
+            "title": {
+                "userPreferred": "Shin Samurai-den YAIBA 2",
+                "native": "\u771f\u2022\u4f8d\u4f1d YAIBA \u7b2c\u4e8c\u671f",
+                "romaji": "Shin Samurai-den YAIBA 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 202564,
+            "idMal": 62989,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799422200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202564-gueNtbyEJWfm.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gueNtbyEJWfm.jpg"
+            },
+            "title": {
+                "userPreferred": "Kakunaru Ue wa",
+                "native": "\u63cf\u304f\u306a\u308b\u3046\u3048\u306f",
+                "romaji": "Kakunaru Ue wa"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 204747,
+            "idMal": 63193,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799503200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png"
+            },
+            "title": {
+                "userPreferred": "One Punch Man 3 Part 2",
+                "native": "\u30ef\u30f3\u30d1\u30f3\u30de\u30f3 \u7b2c3\u671f\u7b2c2\u30af\u30fc\u30eb",
+                "romaji": "One Punch Man 3 Part 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 205130,
+            "idMal": 63215,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799425380
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg"
+            },
+            "title": {
+                "userPreferred": "Histori\u00e9",
+                "native": "\u30d2\u30b9\u30c8\u30ea\u30a8",
+                "romaji": "Histori\u00e9"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 207328,
+            "idMal": 63424,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799499600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-IukfCTafnp3u.jpg"
+            },
+            "title": {
+                "userPreferred": "Yuukyuu no Gusha Asley no, Kenja no Susume",
+                "native": "\u60a0\u4e45\u306e\u611a\u8005\u30a2\u30ba\u30ea\u30fc\u306e\u3001\u8ce2\u8005\u306e\u3059\u309d\u3081",
+                "romaji": "Yuukyuu no Gusha Asley no, Kenja no Susume"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 213052,
+            "idMal": 64374,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799505000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg"
+            },
+            "title": {
+                "userPreferred": "Dengeki Daisy",
+                "native": "\u96fb\u6483\u30c7\u30a4\u30b8\u30fc",
+                "romaji": "Dengeki Daisy"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 213360,
+            "idMal": 64439,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799505000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213360-xNEWCLeQkXkI.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg"
+            },
+            "title": {
+                "userPreferred": "Akane-banashi 2nd Season",
+                "native": "\u3042\u304b\u306d\u567a \u7b2c2\u671f",
+                "romaji": "Akane-banashi 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 213877,
+            "idMal": 64555,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799501400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg"
+            },
+            "title": {
+                "userPreferred": "MURCI\u00c9LAGO",
+                "native": "\u30e0\u30eb\u30b7\u30a8\u30e9\u30b4",
+                "romaji": "MURCI\u00c9LAGO"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 214537,
+            "idMal": 65644,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799449200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214537-iwCVAJaviFw2.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-iwCVAJaviFw2.png"
+            },
+            "title": {
+                "userPreferred": "Cardfight!! Vanguard Veil Lift",
+                "native": "\u30ab\u30fc\u30c9\u30d5\u30a1\u30a4\u30c8!! \u30f4\u30a1\u30f3\u30ac\u30fc\u30c9 \u30d9\u30fc\u30eb\u30ea\u30d5\u30c8",
+                "romaji": "Cardfight!! Vanguard Veil Lift"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 217011,
+            "idMal": 65025,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799496000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg"
+            },
+            "title": {
+                "userPreferred": "Neko to Ryuu 2nd Season",
+                "native": "\u732b\u3068\u7adc \u7b2c2\u671f",
+                "romaji": "Neko to Ryuu 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 9
+            },
+            "remake": false
+        },
+        {
+            "id": 177704,
+            "idMal": 58934,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799506800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png"
+            },
+            "title": {
+                "userPreferred": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+                "native": "\u30de\u30c3\u30b7\u30e5\u30eb-MASHLE- \u4e09\u9b54\u5bfe\u4e89\u795e\u899a\u8005\u6700\u7d42\u8a66\u9a13\u7de8",
+                "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 185697,
+            "idMal": 60549,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799512200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg"
+            },
+            "title": {
+                "userPreferred": "ARCANADEA",
+                "native": "\u30a2\u30eb\u30ab\u30ca\u30c7\u30a3\u30a2",
+                "romaji": "ARCANADEA"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 185699,
+            "idMal": 60555,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799569800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185699-LBNuYhvjYoHB.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185699-LBNuYhvjYoHB.jpg"
+            },
+            "title": {
+                "userPreferred": "Ramen Aka Neko: Sono ni",
+                "native": "\u30e9\u30fc\u30e1\u30f3\u8d64\u732b \u5176\u306e\u4e8c",
+                "romaji": "Ramen Aka Neko: Sono ni"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 188546,
+            "idMal": 61282,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799586000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188546-D7i6uOvfGD9p.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg"
+            },
+            "title": {
+                "userPreferred": "Ore to Yuu-nii!",
+                "native": "\u4ffa\u3068\u60a0\u5144\uff01",
+                "romaji": "Ore to Yuu-nii!"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 189323,
+            "idMal": 61338,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1800172800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg"
+            },
+            "title": {
+                "userPreferred": "Shangri-La Frontier 3rd Season",
+                "native": "\u30b7\u30e3\u30f3\u30b0\u30ea\u30e9\u30fb\u30d5\u30ed\u30f3\u30c6\u30a3\u30a2 3rd season",
+                "romaji": "Shangri-La Frontier 3rd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 197095,
+            "idMal": 62188,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799566200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg"
+            },
+            "title": {
+                "userPreferred": "Kaketa Tsuki no Mercedes",
+                "native": "\u6b20\u3051\u305f\u6708\u306e\u30e1\u30eb\u30bb\u30c7\u30b9",
+                "romaji": "Kaketa Tsuki no Mercedes"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 198728,
+            "idMal": 62483,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799591400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198728-vuqIf9HHt6s7.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg"
+            },
+            "title": {
+                "userPreferred": "Kaze wo Tsugumono",
+                "native": "\u98a8\u3092\u7d99\u3050\u3082\u306e",
+                "romaji": "Kaze wo Tsugumono"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 209224,
+            "idMal": 63706,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799515800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209224-yaEd8jRwXT7R.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-yaEd8jRwXT7R.png"
+            },
+            "title": {
+                "userPreferred": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru",
+                "native": "\u30b2\u30fc\u30e0\u4e16\u754c\u8ee2\u751f\u3008\u30c0\u30f3\u6d3b\u3009\uff5e\u30b2\u30fc\u30de\u30fc\u306f\u3010\u30c0\u30f3\u30b8\u30e7\u30f3\u5c31\u6d3b\u306e\u30b9\u30b9\u30e1\u3011\u3092\u3008\u306f\u3058\u3081\u304b\u3089\u3009\u30d7\u30ec\u30a4\u3059\u308b\uff5e",
+                "romaji": "Game Sekai Tensei <Dankatsu>: Gamer wa [Dungeon Shuukatsu no Susume] wo <Hajime kara> Play Suru"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 210157,
+            "idMal": 63851,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799587800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210157-imNeWrCSUsez.jpg"
+            },
+            "title": {
+                "userPreferred": "Love Live! Hasunosora Jogakuin School Idol Club",
+                "native": "\u30e9\u30d6\u30e9\u30a4\u30d6\uff01\u84ee\u30ce\u7a7a\u5973\u5b66\u9662\u30b9\u30af\u30fc\u30eb\u30a2\u30a4\u30c9\u30eb\u30af\u30e9\u30d6",
+                "romaji": "Love Live! Hasunosora Jogakuin School Idol Club"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 210199,
+            "idMal": 63885,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799510100
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210199-THddm86dG5PI.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg"
+            },
+            "title": {
+                "userPreferred": "The Fable 2nd Season",
+                "native": "\u30b6\u30fb\u30d5\u30a1\u30d6\u30eb \u7b2c2\u671f",
+                "romaji": "The Fable 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 211070,
+            "idMal": 63970,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799510400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211070-tyvpjqxP1ctx.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png"
+            },
+            "title": {
+                "userPreferred": "Pen to Wappa to Jijitsukon",
+                "native": "\u30da\u30f3\u3068\u624b\u9320\u3068\u4e8b\u5b9f\u5a5a",
+                "romaji": "Pen to Wappa to Jijitsukon"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 214049,
+            "idMal": 64600,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799514000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214049-8lsk5vf0XIdu.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg"
+            },
+            "title": {
+                "userPreferred": "Kizuguchi to Houtai",
+                "native": "\u50b7\u53e3\u3068\u5305\u5e2f",
+                "romaji": "Kizuguchi to Houtai"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 214461,
+            "idMal": 64665,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799589600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-CDL87KmAgfe8.png"
+            },
+            "title": {
+                "userPreferred": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu",
+                "native": "\u771f\u306e\u8056\u5973\u3067\u3042\u308b\u79c1\u306f\u8ffd\u653e\u3055\u308c\u307e\u3057\u305f\u3002\u3060\u304b\u3089\u3053\u306e\u56fd\u306f\u3082\u3046\u7d42\u308f\u308a\u3067\u3059",
+                "romaji": "Shin no Seijo de aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari desu"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 215695,
+            "idMal": 64746,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799532000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215695-yMA5eRI5lz9f.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215695-yMA5eRI5lz9f.png"
+            },
+            "title": {
+                "userPreferred": "Komadori Mofmof Parade",
+                "native": "\u3053\u307e\u3069\u308a \u30e2\u30d5\u30e2\u30d5\u30d1\u30ec\u30fc\u30c9",
+                "romaji": "Komadori Mofmof Parade"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 217070,
+            "idMal": 65032,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799592300
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg"
+            },
+            "title": {
+                "userPreferred": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+                "native": "\u3075\u3064\u3064\u304b\u306a\u60aa\u5973\u3067\u306f\u3054\u3056\u3044\u307e\u3059\u304c \uff5e\u96db\u5bae\u8776\u9f20\u3068\u308a\u304b\u3048\u4f1d\uff5e \u7b2c\u4e8c\u5e55",
+                "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 219505,
+            "idMal": 65423,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799532000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219505-HjkAJVkffxS9.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219505-HjkAJVkffxS9.jpg"
+            },
+            "title": {
+                "userPreferred": "Pero Pero\u2605Sparkles",
+                "native": "\u30da\u30ed\u30da\u30ed\u2605\u30b9\u30d1\uff5e\u30af\u30eb\u30ba",
+                "romaji": "Pero Pero\u2605Sparkles"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 220875,
+            "idMal": 65692,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220875-Ip8ELtWlhtkT.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220875-Ip8ELtWlhtkT.jpg"
+            },
+            "title": {
+                "userPreferred": "Yami Shibai 18",
+                "native": "\u95c7\u829d\u5c45 \u5341\u516b\u671f",
+                "romaji": "Yami Shibai 18"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 10
+            },
+            "remake": false
+        },
+        {
+            "id": 187303,
+            "idMal": 61135,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799685000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187303-WjiSJzIFrNff.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg"
+            },
+            "title": {
+                "userPreferred": "Giant Ojou-sama",
+                "native": "\u30b8\u30e3\u30a4\u30a2\u30f3\u30c8\u304a\u5b22\u69d8",
+                "romaji": "Giant Ojou-sama"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 12
+            },
+            "remake": false
+        },
+        {
+            "id": 169579,
+            "idMal": 56732,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799847000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169579-KxMH0iq7jlPr.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png"
+            },
+            "title": {
+                "userPreferred": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+                "native": "\u4e16\u754c\u6700\u9ad8\u306e\u6697\u6bba\u8005\u3001\u7570\u4e16\u754c\u8cb4\u65cf\u306b\u8ee2\u751f\u3059\u308b 2nd\u30b7\u30fc\u30ba\u30f3",
+                "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 13
+            },
+            "remake": false
+        },
+        {
+            "id": 209980,
+            "idMal": 63822,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799767800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png"
+            },
+            "title": {
+                "userPreferred": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+                "native": "\u7570\u4e16\u754c\u3067\u30c1\u30fc\u30c8\u80fd\u529b\u3092\u624b\u306b\u3057\u305f\u4ffa\u306f\u3001\u73fe\u5b9f\u4e16\u754c\u3092\u3082\u7121\u53cc\u3059\u308b \uff5e\u30ec\u30d9\u30eb\u30a2\u30c3\u30d7\u306f\u4eba\u751f\u3092\u5909\u3048\u305f\uff5e 2nd Season",
+                "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 13
+            },
+            "remake": false
+        },
+        {
+            "id": 181951,
+            "idMal": 59928,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799852400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181951-jTcWy5CUkS7L.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg"
+            },
+            "title": {
+                "userPreferred": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+                "native": "\u72fc\u3068\u9999\u8f9b\u6599 MERCHANT MEETS THE WISE WOLF 2\u671f",
+                "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 14
+            },
+            "remake": false
+        },
+        {
+            "id": 203141,
+            "idMal": 63035,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799853960
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203141-g8Yi5csVnER2.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-g8Yi5csVnER2.jpg"
+            },
+            "title": {
+                "userPreferred": "Everyday Host Season 2",
+                "native": "\u3048\u3076\u308a\u3067\u3044\u30db\u30b9\u30c8 Season2",
+                "romaji": "Everyday Host Season 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 14
+            },
+            "remake": false
+        },
+        {
+            "id": 214872,
+            "idMal": 62949,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1799899200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214872-xQXr4LwgxE95.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214872-xQXr4LwgxE95.jpg"
+            },
+            "title": {
+                "userPreferred": "Liangyao",
+                "native": "\u826f\u836f",
+                "romaji": "Liangyao"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 14
+            },
+            "remake": false
+        },
+        {
+            "id": 206874,
+            "idMal": 63632,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1800064800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206874-I8qWXitOSEP0.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-I8qWXitOSEP0.png"
+            },
+            "title": {
+                "userPreferred": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+                "native": "\u8be1\u79d8\u4e4b\u4e3b \u65e0\u9762\u4eba\u7bc7\u200b",
+                "romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 16
+            },
+            "remake": false
+        },
+        {
+            "id": 204363,
+            "idMal": 63139,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1800284400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204363-MtBgHE8uhEpJ.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg"
+            },
+            "title": {
+                "userPreferred": "SAKAMOTO DAYS 2nd Season",
+                "native": "SAKAMOTO DAYS \u7b2c2\u671f",
+                "romaji": "SAKAMOTO DAYS 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 19
+            },
+            "remake": false
+        },
+        {
+            "id": 171630,
+            "idMal": 57557,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1801728000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171630-JDUHqR6V2prg.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg"
+            },
+            "title": {
+                "userPreferred": "THE ONE PIECE",
+                "native": "THE ONE PIECE",
+                "romaji": "THE ONE PIECE"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 2,
+                "day": 4
+            },
+            "remake": true
+        },
+        {
+            "id": 98476,
+            "idMal": 63997,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98476-humj2ScdtAj3.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98476-humj2ScdtAj3.jpg"
+            },
+            "title": {
+                "userPreferred": "Biblia Koshodou no Jiken Techou",
+                "native": "\u30d3\u30d6\u30ea\u30a2\u53e4\u66f8\u5802\u306e\u4e8b\u4ef6\u624b\u5e16",
+                "romaji": "Biblia Koshodou no Jiken Techou"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 141922,
+            "idMal": 62951,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx141922-rAUruFupO3Jz.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141922-rAUruFupO3Jz.jpg"
+            },
+            "title": {
+                "userPreferred": "Shouzen",
+                "native": "\u5c1a\u5584",
+                "romaji": "Shouzen"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 179088,
+            "idMal": 59235,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179088-Lh6Xh2PmW0LC.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179088-Lh6Xh2PmW0LC.jpg"
+            },
+            "title": {
+                "userPreferred": "Minami-ke: Korekara",
+                "native": "\u307f\u306a\u307f\u3051 \u3053\u308c\u304b\u3089",
+                "romaji": "Minami-ke: Korekara"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 184072,
+            "idMal": 60267,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184072-moOrAranX6vj.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184072-moOrAranX6vj.png"
+            },
+            "title": {
+                "userPreferred": "Yuru Camp\u25b3 SEASON 4",
+                "native": "\u3086\u308b\u30ad\u30e3\u30f3\u25b3 SEASON\uff14",
+                "romaji": "Yuru Camp\u25b3 SEASON 4"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 184141,
+            "idMal": 60275,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184141-MDS46wH6VhRV.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184141-MDS46wH6VhRV.jpg"
+            },
+            "title": {
+                "userPreferred": "Boukyaku Battery (TV) 2nd Season",
+                "native": "\u5fd8\u5374\u30d0\u30c3\u30c6\u30ea\u30fc (TV) \u7b2c2\u671f",
+                "romaji": "Boukyaku Battery (TV) 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 185543,
+            "idMal": 60525,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185543-p4mCVhzEn8Gd.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185543-p4mCVhzEn8Gd.jpg"
+            },
+            "title": {
+                "userPreferred": "Nozomanu Fushi no Boukensha 2nd Season",
+                "native": "\u671b\u307e\u306c\u4e0d\u6b7b\u306e\u5192\u967a\u8005 \u7b2c2\u671f",
+                "romaji": "Nozomanu Fushi no Boukensha 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 185657,
+            "idMal": 60548,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185657-Kff82v3RiKl2.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185657-Kff82v3RiKl2.jpg"
+            },
+            "title": {
+                "userPreferred": "Skip to Loafer 2nd Season",
+                "native": "\u30b9\u30ad\u30c3\u30d7\u3068\u30ed\u30fc\u30d5\u30a1\u30fc 2nd season",
+                "romaji": "Skip to Loafer 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 187918,
+            "idMal": 61199,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187918-LFFlYD1rMutc.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187918-LFFlYD1rMutc.jpg"
+            },
+            "title": {
+                "userPreferred": "Houkago Kitaku Biyori",
+                "native": "\u653e\u8ab2\u5f8c\u5e30\u5b85\u3073\u3088\u308a",
+                "romaji": "Houkago Kitaku Biyori"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 188889,
+            "idMal": 61301,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188889-uvUhltk5pcuX.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188889-uvUhltk5pcuX.jpg"
+            },
+            "title": {
+                "userPreferred": "Ma no Monotachi wa Kuwadateru",
+                "native": "\u9b54\u306e\u3082\u306e\u305f\u3061\u306f\u4f01\u3066\u308b",
+                "romaji": "Ma no Monotachi wa Kuwadateru"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 193296,
+            "idMal": 61461,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx193296-jbZOdDKmrIVO.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193296-jbZOdDKmrIVO.jpg"
+            },
+            "title": {
+                "userPreferred": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
+                "native": "\u30c6\u30f3\u30ab\u30a4\u30c1\u3000\u65e5\u672c\u6700\u5f37\u6b66\u82b8\u8005\u6c7a\u5b9a\u6226",
+                "romaji": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 195787,
+            "idMal": 62024,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195787-Ct3WxeyXouhh.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195787-Ct3WxeyXouhh.png"
+            },
+            "title": {
+                "userPreferred": "Unmei no Makimodoshi",
+                "native": "\u904b\u547d\u306e\u5dfb\u623b\u58eb",
+                "romaji": "Unmei no Makimodoshi"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 204361,
+            "idMal": 63134,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204361-QRJdH3RHoqXk.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204361-QRJdH3RHoqXk.jpg"
+            },
+            "title": {
+                "userPreferred": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+                "native": "\u65b0\u3053\u3061\u3089\u845b\u98fe\u533a\u4e80\u6709\u516c\u5712\u524d\u6d3e\u51fa\u6240",
+                "romaji": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": true
+        },
+        {
+            "id": 207692,
+            "idMal": 63472,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207692-Zvrn2flEjaTW.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207692-Zvrn2flEjaTW.jpg"
+            },
+            "title": {
+                "userPreferred": "Namida Ame to Serenade",
+                "native": "\u6d99\u96e8\u3068\u30bb\u30ec\u30ca\u30fc\u30c7",
+                "romaji": "Namida Ame to Serenade"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 208369,
+            "idMal": 63573,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208369-rQlTQ6DxKOEu.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208369-rQlTQ6DxKOEu.png"
+            },
+            "title": {
+                "userPreferred": "Zeikin de Katta Hon",
+                "native": "\u7a0e\u91d1\u3067\u8cb7\u3063\u305f\u672c",
+                "romaji": "Zeikin de Katta Hon"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 209247,
+            "idMal": 63735,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209247-PAwWUmhyvBuJ.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209247-PAwWUmhyvBuJ.jpg"
+            },
+            "title": {
+                "userPreferred": "Boku no Kokoro no Yabai Yatsu 3rd Season",
+                "native": "\u50d5\u306e\u5fc3\u306e\u30e4\u30d0\u30a4\u3084\u3064 \u7b2c3\u671f",
+                "romaji": "Boku no Kokoro no Yabai Yatsu 3rd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 210945,
+            "idMal": 63958,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210945-uVcWtO8UYiOv.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210945-uVcWtO8UYiOv.jpg"
+            },
+            "title": {
+                "userPreferred": "Majo to Youhei",
+                "native": "\u9b54\u5973\u3068\u50ad\u5175",
+                "romaji": "Majo to Youhei"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 211304,
+            "idMal": 64006,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211304-PItzmt5h2yMC.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211304-PItzmt5h2yMC.jpg"
+            },
+            "title": {
+                "userPreferred": "Megane, Tokidoki, Yankee-kun",
+                "native": "\u30e1\u30ac\u30cd\u3001\u6642\u3005\u3001\u30e4\u30f3\u30ad\u30fc\u304f\u3093",
+                "romaji": "Megane, Tokidoki, Yankee-kun"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 211495,
+            "idMal": 64059,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211495-7y66zYmcVgc9.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211495-7y66zYmcVgc9.jpg"
+            },
+            "title": {
+                "userPreferred": "Boushoku no Berserk 2nd Season",
+                "native": "\u66b4\u98df\u306e\u30d9\u30eb\u30bb\u30eb\u30af\u7b2c2\u671f",
+                "romaji": "Boushoku no Berserk 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 213020,
+            "idMal": 64354,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213020-e1kHimTTBtfH.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213020-e1kHimTTBtfH.jpg"
+            },
+            "title": {
+                "userPreferred": "Juuheisou-gata Joshikousei",
+                "native": "\u91cd\u5175\u88c5\u578b\u5973\u5b50\u9ad8\u751f",
+                "romaji": "Juuheisou-gata Joshikousei"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 213106,
+            "idMal": 64379,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213106-4tm8bhuSP0Yz.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213106-4tm8bhuSP0Yz.jpg"
+            },
+            "title": {
+                "userPreferred": "Saikyou Mahoushi no Inton Keikaku",
+                "native": "\u6700\u5f37\u9b54\u6cd5\u5e2b\u306e\u96a0\u9041\u8a08\u753b",
+                "romaji": "Saikyou Mahoushi no Inton Keikaku"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 213131,
+            "idMal": 64380,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213131-8Kksqofy66fL.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213131-8Kksqofy66fL.jpg"
+            },
+            "title": {
+                "userPreferred": "Koiseyo Mayakashi Tenshi-domo",
+                "native": "\u604b\u305b\u3088\u307e\u3084\u304b\u3057\u5929\u4f7f\u3069\u3082",
+                "romaji": "Koiseyo Mayakashi Tenshi-domo"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 213655,
+            "idMal": 64501,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213655-DVYMaIH4YtEV.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213655-DVYMaIH4YtEV.jpg"
+            },
+            "title": {
+                "userPreferred": "LONA",
+                "native": "LONA",
+                "romaji": "LONA"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 213929,
+            "idMal": 64569,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213929-Bdnd6nUcLlFU.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213929-Bdnd6nUcLlFU.jpg"
+            },
+            "title": {
+                "userPreferred": "7-nin no Nemuri Hime",
+                "native": "7\u4eba\u306e\u7720\u308a\u59eb",
+                "romaji": "7-nin no Nemuri Hime"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 214246,
+            "idMal": 64643,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214246-m8CGI76m0Szh.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214246-m8CGI76m0Szh.png"
+            },
+            "title": {
+                "userPreferred": "Yura Yura Q",
+                "native": "\u3086\u3089\u3086\u3089\uff31",
+                "romaji": "Yura Yura Q"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 214368,
+            "idMal": 64664,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214368-w9xdosmlcsV7.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214368-w9xdosmlcsV7.jpg"
+            },
+            "title": {
+                "userPreferred": "Kusunoki-san wa Koukou Debut ni Shippaishiteiru",
+                "native": "\u6960\u6728\u3055\u3093\u306f\u9ad8\u6821\u30c7\u30d3\u30e5\u30fc\u306b\u5931\u6557\u3057\u3066\u3044\u308b",
+                "romaji": "Kusunoki-san wa Koukou Debut ni Shippaishiteiru"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 214380,
+            "idMal": 64667,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214380-s4oDV8jyL1zQ.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214380-s4oDV8jyL1zQ.png"
+            },
+            "title": {
+                "userPreferred": "Kidou Senshi Gundam RG XARX-ZERO",
+                "native": "\u6a5f\u52d5\u6226\u58eb\u30ac\u30f3\u30c0\u30e0RG XARX-ZERO",
+                "romaji": "Kidou Senshi Gundam RG XARX-ZERO"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 214483,
+            "idMal": 64695,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214483-NV4TuIJBSFjv.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214483-NV4TuIJBSFjv.jpg"
+            },
+            "title": {
+                "userPreferred": "Odoru Sennen Kazoku",
+                "native": "\u8e0a\u308b\u5343\u5e74\u5bb6\u65cf",
+                "romaji": "Odoru Sennen Kazoku"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 214484,
+            "idMal": 64694,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214484-zkK91kcsHSN7.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214484-zkK91kcsHSN7.png"
+            },
+            "title": {
+                "userPreferred": "Senren\uff0aBanka",
+                "native": "\u5343\u604b\uff0a\u4e07\u82b1",
+                "romaji": "Senren\uff0aBanka"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 215791,
+            "idMal": 64844,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215791-VYBlCVJV5P94.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215791-VYBlCVJV5P94.jpg"
+            },
+            "title": {
+                "userPreferred": "Maiden Blood",
+                "native": "Maiden Blood",
+                "romaji": "Maiden Blood"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 216312,
+            "idMal": 64877,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216312-gbIA5ujUIr37.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216312-gbIA5ujUIr37.jpg"
+            },
+            "title": {
+                "userPreferred": "Boku no Suki na Hito ga Suki na Hito",
+                "native": "\u307c\u304f\u306e\u597d\u304d\u306a\u4eba\u304c\u597d\u304d\u306a\u4eba",
+                "romaji": "Boku no Suki na Hito ga Suki na Hito"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 217330,
+            "idMal": 65070,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217330-myGLhUCRbyfm.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217330-myGLhUCRbyfm.jpg"
+            },
+            "title": {
+                "userPreferred": "Tensei Shitara Slime Datta Ken: Clayman REVENGE",
+                "native": "\u8ee2\u751f\u3057\u305f\u3089\u30b9\u30e9\u30a4\u30e0\u3060\u3063\u305f\u4ef6 \u30af\u30ec\u30a4\u30de\u30f3REVENGE",
+                "romaji": "Tensei Shitara Slime Datta Ken: Clayman REVENGE"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 217457,
+            "idMal": 65080,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217457-6ULbOL7Wg4pU.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217457-6ULbOL7Wg4pU.jpg"
+            },
+            "title": {
+                "userPreferred": "Houkago no Idol ni wa Himitsu ga Aru",
+                "native": "\u653e\u8ab2\u5f8c\u306e\u30a2\u30a4\u30c9\u30eb\u306b\u306f\u79d8\u5bc6\u304c\u3042\u308b",
+                "romaji": "Houkago no Idol ni wa Himitsu ga Aru"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 218439,
+            "idMal": 65205,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218439-deyWUlrU5uk4.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218439-deyWUlrU5uk4.jpg"
+            },
+            "title": {
+                "userPreferred": "Shiawase Kanako no Koroshiya Seikatsu",
+                "native": "\u5e78\u305b\u30ab\u30ca\u30b3\u306e\u6bba\u3057\u5c4b\u751f\u6d3b",
+                "romaji": "Shiawase Kanako no Koroshiya Seikatsu"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 219243,
+            "idMal": 65298,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219243-o9iT7Rl7vB4k.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219243-o9iT7Rl7vB4k.png"
+            },
+            "title": {
+                "userPreferred": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita Part II",
+                "native": "\u30ed\u30e1\u30ea\u30a2\u6226\u8a18 \u301c\u9b54\u738b\u3092\u5012\u3057\u305f\u5f8c\u3082\u4eba\u985e\u3084\u3070\u305d\u3046\u3060\u304b\u3089\u8ecd\u968a\u7d44\u7e54\u3057\u305f\u301c \u7b2cII\u30af\u30fc\u30eb",
+                "romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita Part II"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 220167,
+            "idMal": 63960,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220167-kiefD7qyrIQ1.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220167-kiefD7qyrIQ1.jpg"
+            },
+            "title": {
+                "userPreferred": "Hidan no Aria Corto",
+                "native": "\u7dcb\u5f3e\u306e\u30a2\u30ea\u30a2 Corto",
+                "romaji": "Hidan no Aria Corto"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": true
+        },
+        {
+            "id": 220722,
+            "idMal": 65608,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220722-k5wYFdaS7oGK.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220722-k5wYFdaS7oGK.jpg"
+            },
+            "title": {
+                "userPreferred": "Kuru Hi mo Neko Me~waku",
+                "native": "\u6765\u308b\u65e5\u3082\u306d\u3053\u3081\uff5e\u308f\u304f",
+                "romaji": "Kuru Hi mo Neko Me~waku"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 221350,
+            "idMal": 65766,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221350-hmQWMqWWKQdH.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg"
+            },
+            "title": {
+                "userPreferred": "Aoashi 2nd Season Part 2",
+                "native": "\u30a2\u30aa\u30a2\u30b7 \u7b2c2\u671f\u7b2c2\u30af\u30fc\u30eb",
+                "romaji": "Aoashi 2nd Season Part 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 221444,
+            "idMal": 65812,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221444-em65TZNnEBlp.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221444-em65TZNnEBlp.jpg"
+            },
+            "title": {
+                "userPreferred": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+                "native": "\u63a8\u3057\u306e\u4e00\u9014\u3059\u304e\u308b\u57f7\u7740\u3092\u3001\u79c1\u306f\u307e\u3060\u77e5\u3089\u306a\u3044",
+                "romaji": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": null
+            },
+            "remake": false
+        },
+        {
+            "id": 200927,
+            "idMal": 62841,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1806674400
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200927-8YuuHUNauU45.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200927-8YuuHUNauU45.jpg"
+            },
+            "title": {
+                "userPreferred": "Kusuriya no Hitorigoto 3rd Season Part 2",
+                "native": "\u85ac\u5c4b\u306e\u3072\u3068\u308a\u3054\u3068 \u7b2c3\u671f \u7b2c2\u30af\u30fc\u30eb",
+                "romaji": "Kusuriya no Hitorigoto 3rd Season Part 2"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": 2
+            },
+            "remake": false
+        },
+        {
+            "id": 211496,
+            "idMal": 64058,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1806759000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211496-zBucCHCPFFgy.png",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211496-zBucCHCPFFgy.png"
+            },
+            "title": {
+                "userPreferred": "Kagurabachi",
+                "native": "\u30ab\u30b0\u30e9\u30d0\u30c1",
+                "romaji": "Kagurabachi"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": 3
+            },
+            "remake": false
+        },
+        {
+            "id": 214725,
+            "idMal": 64731,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1806796800
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214725-vWbUFya3zza8.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214725-vWbUFya3zza8.jpg"
+            },
+            "title": {
+                "userPreferred": "Digimon: Ao no Akashi",
+                "native": "\u30c7\u30b8\u30e2\u30f3\u30a2\u30aa\u30ce\u30a2\u30ab\u30b7",
+                "romaji": "Digimon: Ao no Akashi"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": 4
+            },
+            "remake": false
+        },
+        {
+            "id": 199597,
+            "idMal": 62613,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1807365600
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199597-meLNcHRyqMR6.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg"
+            },
+            "title": {
+                "userPreferred": "Youchien WARS",
+                "native": "\u5e7c\u7a1a\u5712WARS",
+                "romaji": "Youchien WARS"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 4,
+                "day": 10
+            },
+            "remake": false
         }
     ]
 }
