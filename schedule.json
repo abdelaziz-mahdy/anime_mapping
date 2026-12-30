@@ -1,5 +1,5 @@
 {
-    "__version__": 1010,
+    "__version__": 1011,
     "data": [
         {
             "id": 21,
@@ -274,23 +274,6 @@
             }
         },
         {
-            "id": 187990,
-            "idMal": 63818,
-            "nextAiringEpisode": {
-                "episode": 12,
-                "airingAt": 1798552800
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png"
-            },
-            "title": {
-                "userPreferred": "Battle Spirits [Re] Zekkai no Kuu",
-                "native": "Battle Spirits [Re] \u7d76\u754c\u306e\u7a7a",
-                "romaji": "Battle Spirits [Re] Zekkai no Kuu"
-            }
-        },
-        {
             "id": 188753,
             "idMal": 61297,
             "nextAiringEpisode": {
@@ -311,8 +294,8 @@
             "id": 199409,
             "idMal": 62248,
             "nextAiringEpisode": {
-                "episode": 26,
-                "airingAt": 1798596000
+                "episode": 27,
+                "airingAt": 1799200800
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
@@ -328,8 +311,8 @@
             "id": 202282,
             "idMal": 60348,
             "nextAiringEpisode": {
-                "episode": 2,
-                "airingAt": 1798556400
+                "episode": 3,
+                "airingAt": 1799161200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
@@ -430,8 +413,8 @@
             "id": 204656,
             "idMal": 63151,
             "nextAiringEpisode": {
-                "episode": 53,
-                "airingAt": 1798585200
+                "episode": 54,
+                "airingAt": 1799190000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
@@ -634,8 +617,8 @@
             "id": 214974,
             "idMal": 62218,
             "nextAiringEpisode": {
-                "episode": 29,
-                "airingAt": 1798596000
+                "episode": 30,
+                "airingAt": 1798682400
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
@@ -652,7 +635,7 @@
             "idMal": 64867,
             "nextAiringEpisode": {
                 "episode": 14,
-                "airingAt": 1798977600
+                "airingAt": 1800187200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
@@ -1118,8 +1101,8 @@
                 "airingAt": 1799196840
             },
             "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-swSZ8tepzbOw.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-swSZ8tepzbOw.jpg"
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-7kxhUOxwuu3U.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-7kxhUOxwuu3U.jpg"
             },
             "title": {
                 "userPreferred": "Wanpaku! Touken Ranbu",
@@ -1233,8 +1216,8 @@
                 "airingAt": 1799598540
             },
             "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-VzyfUSSa1eTx.png",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-8cGkVASJBcAL.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-8cGkVASJBcAL.jpg"
             },
             "title": {
                 "userPreferred": "Nabe ni Dangan wo Ukenagara",
@@ -2346,6 +2329,26 @@
                 "year": 2027,
                 "month": 1,
                 "day": 19
+            },
+            "remake": false
+        },
+        {
+            "id": 213987,
+            "idMal": 64584,
+            "nextAiringEpisode": null,
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213987-rPrDDLZsbZjD.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213987-rPrDDLZsbZjD.jpg"
+            },
+            "title": {
+                "userPreferred": "Hei Bai",
+                "native": "\u9ed1\u767d\u53cc\u9f99",
+                "romaji": "Hei Bai"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 2,
+                "day": null
             },
             "remake": false
         },
