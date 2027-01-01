@@ -1,5 +1,5 @@
 {
-    "__version__": 1012,
+    "__version__": 1013,
     "data": [
         {
             "id": 21,
@@ -345,8 +345,8 @@
             "id": 202846,
             "idMal": 62958,
             "nextAiringEpisode": {
-                "episode": 4,
-                "airingAt": 1798772400
+                "episode": 5,
+                "airingAt": 1799377200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
@@ -499,7 +499,7 @@
             "idMal": 63352,
             "nextAiringEpisode": {
                 "episode": 40,
-                "airingAt": 1798936200
+                "airingAt": 1799541000
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206523-2IaJCk4R7i63.jpg",
@@ -614,6 +614,23 @@
             }
         },
         {
+            "id": 213497,
+            "idMal": 64467,
+            "nextAiringEpisode": {
+                "episode": 2,
+                "airingAt": 1799332200
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg"
+            },
+            "title": {
+                "userPreferred": "Sudachi no Maoujou",
+                "native": "\u3059\u3060\u3061\u306e\u9b54\u738b\u57ce",
+                "romaji": "Sudachi no Maoujou"
+            }
+        },
+        {
             "id": 214260,
             "idMal": 61619,
             "nextAiringEpisode": {
@@ -702,8 +719,8 @@
             "id": 217624,
             "idMal": 65095,
             "nextAiringEpisode": {
-                "episode": 14,
-                "airingAt": 1798709400
+                "episode": 15,
+                "airingAt": 1799314200
             },
             "coverImage": {
                 "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
@@ -768,29 +785,6 @@
         }
     ],
     "upcoming": [
-        {
-            "id": 213497,
-            "idMal": 64467,
-            "nextAiringEpisode": {
-                "episode": 1,
-                "airingAt": 1798727400
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg"
-            },
-            "title": {
-                "userPreferred": "Sudachi no Maoujou",
-                "native": "\u3059\u3060\u3061\u306e\u9b54\u738b\u57ce",
-                "romaji": "Sudachi no Maoujou"
-            },
-            "startDate": {
-                "year": 2026,
-                "month": 12,
-                "day": 31
-            },
-            "remake": false
-        },
         {
             "id": 207782,
             "idMal": 63476,
@@ -882,6 +876,29 @@
                 "day": 2
             },
             "remake": true
+        },
+        {
+            "id": 217011,
+            "idMal": 65025,
+            "nextAiringEpisode": {
+                "episode": 1,
+                "airingAt": 1798893000
+            },
+            "coverImage": {
+                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
+                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg"
+            },
+            "title": {
+                "userPreferred": "Neko to Ryuu 2nd Season",
+                "native": "\u732b\u3068\u7adc \u7b2c2\u671f",
+                "romaji": "Neko to Ryuu 2nd Season"
+            },
+            "startDate": {
+                "year": 2027,
+                "month": 1,
+                "day": 2
+            },
+            "remake": false
         },
         {
             "id": 186741,
@@ -1769,29 +1786,6 @@
                 "userPreferred": "Cardfight!! Vanguard Veil Lift",
                 "native": "\u30ab\u30fc\u30c9\u30d5\u30a1\u30a4\u30c8!! \u30f4\u30a1\u30f3\u30ac\u30fc\u30c9 \u30d9\u30fc\u30eb\u30ea\u30d5\u30c8",
                 "romaji": "Cardfight!! Vanguard Veil Lift"
-            },
-            "startDate": {
-                "year": 2027,
-                "month": 1,
-                "day": 9
-            },
-            "remake": false
-        },
-        {
-            "id": 217011,
-            "idMal": 65025,
-            "nextAiringEpisode": {
-                "episode": 1,
-                "airingAt": 1799496000
-            },
-            "coverImage": {
-                "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
-                "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg"
-            },
-            "title": {
-                "userPreferred": "Neko to Ryuu 2nd Season",
-                "native": "\u732b\u3068\u7adc \u7b2c2\u671f",
-                "romaji": "Neko to Ryuu 2nd Season"
             },
             "startDate": {
                 "year": 2027,
